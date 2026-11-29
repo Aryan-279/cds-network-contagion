@@ -1,0 +1,17 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+
+# Local virtual environments
+.venv/
+venv/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Locally reproduced simulation outputs
+/reproduced_main/
