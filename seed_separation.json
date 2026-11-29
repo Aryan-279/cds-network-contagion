@@ -1,0 +1,23 @@
+{
+  "historical_profiles": 1105,
+  "main_profiles": 100,
+  "sources": {
+    "RISE_Shock_Pilot(1).zip:calibration": {
+      "overlap": 0,
+      "profiles": 500
+    },
+    "RISE_Shock_Pilot(1).zip:validation": {
+      "overlap": 0,
+      "profiles": 500
+    },
+    "RISE_Task_7_1_Verified_Generator.zip:profiles": {
+      "overlap": 0,
+      "profiles": 100
+    },
+    "RISE_Task_7_6_Integrated_Pipeline.zip:pilot": {
+      "overlap": 0,
+      "profiles": 5
+    }
+  },
+  "status": "passed"
+}

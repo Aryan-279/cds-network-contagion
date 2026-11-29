@@ -1,0 +1,55 @@
+{
+  "boundary": 1e-10,
+  "cap": 10000,
+  "corporate_haircut": 0.138,
+  "coverage_tolerance": 1e-12,
+  "mortgage_haircut": 0.046,
+  "mpmath": "1.3.0",
+  "numba": "0.65.1",
+  "numpy": "2.3.5",
+  "proposal_batch": 25000,
+  "proposal_cap": 2000000,
+  "python": "3.13.5",
+  "root_seed": 82020261129,
+  "seed_keys": "SeedSequence(root, spawn_key=(system_id, stream, topology_id?, start_id?, equal?))",
+  "source_sha256": {
+    "allocation.py": "266529e3b46f2d430e6537fc39ebcaa98b3a54edf7ff4fc1bab986b3704fe92a",
+    "banking.py": "e8bdf1bb19965d04ae120f81fb0f3694aeded67d71f94b71265d525078476b8f",
+    "clearing.py": "570d7cdb6af429d968daf53e96a33204b78d954f5be27579fb5a351d77a72a34",
+    "original_shock_pilot.py": "6d7684f0da040f29d2b4e56ad17ed93992b91d4c0e86e8a12ae15049e15dfa78",
+    "pipeline.py": "b17c9bc733feb68aba397e8f2f2dcfa84ece914835c2456658c3122aabf34575",
+    "production.py": "bb774816d488cd5a50fae502c2614735c439cacdb09107286ee1a192ca90f69d",
+    "topology.py": "adebb10605a0579d4fbb6656f93a789c652fc7d64e5b4133667b3e2d77025ece"
+  },
+  "spacing": 2000,
+  "stage": "main",
+  "starts": 5,
+  "steps": 10,
+  "streams": {
+    "ALLOCATION": 2,
+    "ANALYSIS": 4,
+    "BANKING": 0,
+    "TOPOLOGY": 1,
+    "TRANSFER": 3
+  },
+  "systems": 100,
+  "tolerance": 1e-12,
+  "topologies": {
+    "core_periphery": 1,
+    "random": 0
+  },
+  "weights": {
+    "core_periphery": [
+      8,
+      4,
+      2,
+      1
+    ],
+    "random": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

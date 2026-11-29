@@ -1,0 +1,237 @@
+main: system 1/100, 210 rows, 1.77s
+main: system 2/100, 420 rows, 2.55s
+main: system 3/100, 630 rows, 3.30s
+main: system 4/100, 840 rows, 4.17s
+main: system 5/100, 1050 rows, 4.98s
+main: system 6/100, 1260 rows, 5.84s
+main: system 7/100, 1470 rows, 6.64s
+main: system 8/100, 1680 rows, 7.43s
+main: system 9/100, 1890 rows, 8.21s
+main: system 10/100, 2100 rows, 8.99s
+main: system 11/100, 2310 rows, 9.79s
+main: system 12/100, 2520 rows, 10.57s
+main: system 13/100, 2730 rows, 11.46s
+main: system 14/100, 2940 rows, 12.27s
+main: system 15/100, 3150 rows, 13.11s
+main: system 16/100, 3360 rows, 14.02s
+main: system 17/100, 3570 rows, 14.92s
+main: system 18/100, 3780 rows, 15.74s
+main: system 19/100, 3990 rows, 16.51s
+main: system 20/100, 4200 rows, 17.30s
+main: system 21/100, 4410 rows, 18.07s
+main: system 22/100, 4620 rows, 18.86s
+main: system 23/100, 4830 rows, 19.64s
+main: system 24/100, 5040 rows, 20.48s
+main: system 25/100, 5250 rows, 21.29s
+main: system 26/100, 5460 rows, 22.09s
+main: system 27/100, 5670 rows, 22.92s
+main: system 28/100, 5880 rows, 23.74s
+main: system 29/100, 6090 rows, 24.53s
+main: system 30/100, 6300 rows, 25.37s
+main: system 31/100, 6510 rows, 26.20s
+main: system 32/100, 6720 rows, 27.07s
+main: system 33/100, 6930 rows, 27.93s
+main: system 34/100, 7140 rows, 28.80s
+main: system 35/100, 7350 rows, 29.67s
+main: system 36/100, 7560 rows, 30.53s
+main: system 37/100, 7770 rows, 31.38s
+main: system 38/100, 7980 rows, 32.22s
+main: system 39/100, 8190 rows, 33.01s
+main: system 40/100, 8400 rows, 33.78s
+main: system 41/100, 8610 rows, 34.62s
+main: system 42/100, 8820 rows, 35.49s
+main: system 43/100, 9030 rows, 36.30s
+main: system 44/100, 9240 rows, 37.07s
+main: system 45/100, 9450 rows, 37.88s
+main: system 46/100, 9660 rows, 38.70s
+main: system 47/100, 9870 rows, 39.55s
+main: system 48/100, 10080 rows, 40.39s
+main: system 49/100, 10290 rows, 41.22s
+main: system 50/100, 10500 rows, 42.03s
+main: system 51/100, 10710 rows, 42.83s
+main: system 52/100, 10920 rows, 43.63s
+main: system 53/100, 11130 rows, 44.42s
+main: system 54/100, 11340 rows, 45.22s
+main: system 55/100, 11550 rows, 46.02s
+main: system 56/100, 11760 rows, 46.82s
+main: system 57/100, 11970 rows, 47.64s
+main: system 58/100, 12180 rows, 48.43s
+main: system 59/100, 12390 rows, 49.22s
+main: system 60/100, 12600 rows, 50.04s
+main: system 61/100, 12810 rows, 50.82s
+main: system 62/100, 13020 rows, 51.61s
+main: system 63/100, 13230 rows, 52.39s
+main: system 64/100, 13440 rows, 53.20s
+main: system 65/100, 13650 rows, 54.06s
+main: system 66/100, 13860 rows, 54.90s
+main: system 67/100, 14070 rows, 55.71s
+main: system 68/100, 14280 rows, 56.51s
+main: system 69/100, 14490 rows, 57.31s
+main: system 70/100, 14700 rows, 58.10s
+main: system 71/100, 14910 rows, 58.87s
+main: system 72/100, 15120 rows, 59.65s
+main: system 73/100, 15330 rows, 60.43s
+main: system 74/100, 15540 rows, 61.24s
+main: system 75/100, 15750 rows, 62.02s
+main: system 76/100, 15960 rows, 62.84s
+main: system 77/100, 16170 rows, 63.67s
+main: system 78/100, 16380 rows, 64.48s
+main: system 79/100, 16590 rows, 65.31s
+main: system 80/100, 16800 rows, 66.15s
+main: system 81/100, 17010 rows, 66.99s
+main: system 82/100, 17220 rows, 67.80s
+main: system 83/100, 17430 rows, 68.65s
+main: system 84/100, 17640 rows, 69.43s
+main: system 85/100, 17850 rows, 70.23s
+main: system 86/100, 18060 rows, 71.02s
+main: system 87/100, 18270 rows, 71.81s
+main: system 88/100, 18480 rows, 72.58s
+main: system 89/100, 18690 rows, 73.36s
+main: system 90/100, 18900 rows, 74.19s
+main: system 91/100, 19110 rows, 75.01s
+main: system 92/100, 19320 rows, 75.80s
+main: system 93/100, 19530 rows, 76.65s
+main: system 94/100, 19740 rows, 77.51s
+main: system 95/100, 19950 rows, 78.35s
+main: system 96/100, 20160 rows, 79.18s
+main: system 97/100, 20370 rows, 79.99s
+main: system 98/100, 20580 rows, 80.85s
+main: system 99/100, 20790 rows, 81.70s
+main: system 100/100, 21000 rows, 82.56s
+{
+  "status": "passed",
+  "rows": 21000,
+  "systems": 100,
+  "topologies": 200,
+  "unique_allocations": 21000,
+  "unique_cases": 21000,
+  "bank_classifications": 2100000,
+  "clearing_fallbacks": 0,
+  "dense_crosschecks": 0,
+  "tight_reference_crosschecks": 0,
+  "accepted_transfers": 40000000,
+  "proposal_count": 40012740,
+  "rejected_proposals": 12740,
+  "rejection_breakdown": [
+    0,
+    0,
+    12740,
+    0
+  ],
+  "discarded": 0,
+  "maxima": {
+    "coverage_relative_error": 1.2594597188441504e-15,
+    "covered_identity_bn": 2.842170943040401e-14,
+    "payment_residual_bn": 4.222044935886515e-11,
+    "conservation_bn": 1.028475082875957e-10,
+    "fixed_point_residual": 9.999778782798785e-13,
+    "iterations": 16.0
+  },
+  "minima": {
+    "absolute_financial_margin": 3.5248952102267923e-09
+  },
+  "elapsed_seconds": 90.32346043199999,
+  "system_seconds": [
+    1.765445966999991,
+    0.7794972569999885,
+    0.7588705880000077,
+    0.8700821139999988,
+    0.8060117200000008,
+    0.864161045000003,
+    0.799616142000005,
+    0.7831075910000038,
+    0.7874789249999878,
+    0.7758348179999928,
+    0.8005701219999963,
+    0.782309436999995,
+    0.8909827179999894,
+    0.8070428010000086,
+    0.8406835400000006,
+    0.9098523430000114,
+    0.8971631739999992,
+    0.8244199129999998,
+    0.7675217590000045,
+    0.786165326999992,
+    0.7771703370000012,
+    0.7851705860000067,
+    0.7801608639999955,
+    0.8356705730000016,
+    0.8112312599999996,
+    0.7991454199999879,
+    0.8383729640000013,
+    0.8189705539999892,
+    0.7886794740000056,
+    0.8361510490000086,
+    0.8331934250000046,
+    0.8683741220000059,
+    0.8608649439999994,
+    0.8686016989999956,
+    0.8677018140000001,
+    0.8646793040000063,
+    0.8454716770000061,
+    0.840776524000006,
+    0.7924434350000098,
+    0.7720013789999882,
+    0.8344585319999851,
+    0.8713111760000061,
+    0.8079002540000033,
+    0.7742662569999936,
+    0.8103407629999992,
+    0.8156883679999964,
+    0.8485983449999992,
+    0.8423781589999919,
+    0.8308516589999897,
+    0.8143787700000189,
+    0.7990858670000023,
+    0.8019459490000145,
+    0.7888794369999914,
+    0.7934631029999935,
+    0.8056888620000109,
+    0.800451446000011,
+    0.8163566560000106,
+    0.7878461479999999,
+    0.7937958060000199,
+    0.8183529879999867,
+    0.7847248030000173,
+    0.7871511109999858,
+    0.7804294540000001,
+    0.8092993719999981,
+    0.8576189609999858,
+    0.842684227999996,
+    0.8039864370000203,
+    0.7999567980000108,
+    0.8032777780000231,
+    0.7941116050000119,
+    0.7626118070000132,
+    0.7858127800000148,
+    0.7818645680000031,
+    0.8083759820000012,
+    0.7824415219999992,
+    0.8148496180000109,
+    0.8264958549999903,
+    0.8198694909999915,
+    0.8227672310000003,
+    0.8455209330000173,
+    0.8392151930000011,
+    0.8102262129999929,
+    0.8432903700000054,
+    0.7794158650000043,
+    0.8089857420000044,
+    0.7853945759999874,
+    0.7896392520000006,
+    0.7709926789999884,
+    0.7778104799999994,
+    0.8306793069999969,
+    0.8240181669999913,
+    0.7867639929999939,
+    0.8473654140000235,
+    0.8627621409999904,
+    0.8431023990000028,
+    0.8305662970000185,
+    0.8067273190000037,
+    0.8614268329999959,
+    0.8476674609999861,
+    0.8618142429999978
+  ],
+  "bytes_data": 806182506
+}

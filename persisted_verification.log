@@ -1,0 +1,5 @@
+Persisted-data verification: 25/100 systems
+Persisted-data verification: 50/100 systems
+Persisted-data verification: 75/100 systems
+Persisted-data verification: 100/100 systems
+{'status': 'passed', 'systems': 100, 'topologies': 200, 'cases': 21000, 'file_hashes_verified': 302, 'accepted_transfers': 40000000, 'proposals': 40012740, 'counts': {'cases': 21000}, 'maxima': {'coverage_relative_error': 1.2594597188441504e-15, 'hhi_error': 2.0816681711721685e-17, 'gini_error': 3.3306690738754696e-16, 'fixed_point_residual': 9.999778782798785e-13, 'conservation_bn': 1.0273026873619528e-10, 'loss_error_bn': 1.3877787807814457e-17}, 'elapsed_seconds': 11.770980941999994}
