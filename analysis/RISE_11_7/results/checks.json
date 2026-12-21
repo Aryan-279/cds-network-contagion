@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "baseline_sha256": "9f557378cc0187348cc877e0eb39199d419305c4506155ed26f903682d8845a6",
+  "baseline_allocations": 21000,
+  "systems": 100,
+  "starts_per_system": 5,
+  "original_contrasts": 15,
+  "paired_starts_rechecked": 3500,
+  "conditions": 7,
+  "max_abs_difference_task9_in_display_units": 3.147704319417244e-12,
+  "max_abs_difference_task11_3_in_display_units": 1.4210854715202004e-14,
+  "mean_interval_multiplier": 1.984,
+  "bootstrap_used": false,
+  "input_sha256": {
+    "summary.csv": "0dcc817b18fde314d19a8b1e8d39620708b72a7aa1ba44653d8379455cd11e7d",
+    "endpoint_starts.csv": "acf4b27169ee4ed8f509b023c4f7c30ce7d9a2d9882b09594a943a638d342cc7",
+    "endpoint_systems.csv": "f3d6ea8c2e203d75f6050a1996a758c9e142acd9b4030e2a31d422f2e9be8884",
+    "endpoints.csv": "e9da957bba78e533a3dce542d0709fe2cc43f6f3f026f2664ecd4e92167ca0a2",
+    "paired_topology.csv": "c5a8ca636d273a2e84d6a3b3d4d73bec93ce37c2354091c1a0386dc2c8cdba7a"
+  }
+}

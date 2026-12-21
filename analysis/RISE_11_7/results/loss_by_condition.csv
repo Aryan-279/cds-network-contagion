@@ -1,0 +1,8 @@
+topology,shock,unit,systems,mean,median,positive,negative,tied
+random,mild,USD millions,100,2.1605423757486917,0.0,42,16,42
+random,original,USD millions,100,10.833496910312158,3.3165862512605093,75,19,6
+random,harsh,USD millions,100,34.299616696988046,20.735427486859816,94,6,0
+core_periphery,mild,USD millions,100,0.15098584078606764,0.0,11,35,54
+core_periphery,original,USD millions,100,-1.6989885054186349,-0.792534681584038,21,70,9
+core_periphery,harsh,USD millions,100,-8.588255215866674,-4.624919740604625,16,84,0
+random_core,original,USD millions,100,14.539921001446674,5.507638199410575,79,14,7

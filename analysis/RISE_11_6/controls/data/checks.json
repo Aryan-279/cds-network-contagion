@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "systems": 100,
+  "bank_profiles": 10000,
+  "primary_flags_verified": 30000,
+  "unique_system_shock_keys": 300,
+  "case_rows_checked": 73500,
+  "original_two_design_rows": 21000,
+  "max_bank_car_discrepancy": 5.551115123125783e-17,
+  "max_weighted_car_discrepancy": 5.551115123125783e-17,
+  "fold_rule": "system_id modulo 5",
+  "models_fitted": 0,
+  "cases_sha256": "1a65ee3267cd6e8a3a4148fb1cbf7a3b7cba307d1bf14aa06e758a4ae73168d3",
+  "system_npz_concatenated_sha256": "713db65660f43690e3568b50b2d7659987ec33719fb4415c0d47e64b258d287e",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  }
+}

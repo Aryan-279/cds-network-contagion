@@ -1,0 +1,19 @@
+{
+  "input_sha256_uncompressed": "9f557378cc0187348cc877e0eb39199d419305c4506155ed26f903682d8845a6",
+  "original_sha256": "9f557378cc0187348cc877e0eb39199d419305c4506155ed26f903682d8845a6",
+  "controls_sha256": "bae4d418988169b832f19c6d85b485609008bc75025b39a1d521c10ac51078e5",
+  "systems": 100,
+  "original_shock_cases": 21000,
+  "design_specific_rows": 10500,
+  "outer_folds": 5,
+  "systems_per_test_fold": 20,
+  "outer_training_systems": 80,
+  "inner_training_systems": 60,
+  "inner_validation_systems": 20,
+  "selection_count": 120,
+  "versions": {
+    "Python": "3.12.16",
+    "NumPy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

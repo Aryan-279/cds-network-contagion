@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "shock": "original",
+  "systems": 100,
+  "starts_per_system": 5,
+  "endpoints_checked": 3000,
+  "excluded_pairs": 0,
+  "absolute_tolerance_usd_m": 1e-10,
+  "python": "3.12.16",
+  "networks": {
+    "random": {
+      "orders_verified": 6,
+      "all_order_sums_exact": true,
+      "closed_form_exact": true,
+      "reverse_sign_exact": true,
+      "max_difference_from_source_usd_m": 1.7763568394002505e-15
+    },
+    "core_periphery": {
+      "orders_verified": 6,
+      "all_order_sums_exact": true,
+      "closed_form_exact": true,
+      "reverse_sign_exact": true,
+      "max_difference_from_source_usd_m": 6.661338147750939e-16
+    },
+    "random_core": {
+      "orders_verified": 6,
+      "all_order_sums_exact": true,
+      "closed_form_exact": true,
+      "reverse_sign_exact": true,
+      "max_difference_from_source_usd_m": 3.552713678800501e-15
+    }
+  },
+  "input_sha256": {
+    "changes.csv": "e8a47bbf6b67b0cceb278478c0cdec848f0707a9f709384fe3c367579248b24b",
+    "checks.json": "862d9c253f65b5ab0516368789f25f109e8c1c35fe35eb5596f141f0f035aff9",
+    "endpoints.csv": "1ee7a72f40fe0eda5abe22ba581dcf82f76946d8c73f729e3abc6445d0f8d624",
+    "factors.csv": "6390a9a0de59608b0b8a10d88a59e6efe6163514a551910a9e87d49803c002f3",
+    "zero_checks.csv": "5a04ea3b9148745b4d5a0a6b72769fa141cbe79c73626441fb10a38c1ff9a638"
+  }
+}

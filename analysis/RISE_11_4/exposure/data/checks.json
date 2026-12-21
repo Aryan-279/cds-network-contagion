@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "case_rows": 73500,
+  "allocations": 31500,
+  "active_seller_entries": 3147480,
+  "inactive_seller_entries": 2520,
+  "networks": 300,
+  "networks_with_change": 300,
+  "networks_with_zero_sellers_excluded": 22,
+  "active_min": 98,
+  "active_max": 100,
+  "minimum_positive_notional_bn": 1.1918609364411237e-11,
+  "max_difference_in_independent_means": 3.197442310920451e-14,
+  "max_notional_difference_bn": 1.1368683772161603e-13,
+  "endpoint_pairs": 1500,
+  "min_absolute_paired_change": 0.0009524628441859306,
+  "min_absolute_system_change": 0.0006229479417225292,
+  "cases_sha256": "1a65ee3267cd6e8a3a4148fb1cbf7a3b7cba307d1bf14aa06e758a4ae73168d3"
+}

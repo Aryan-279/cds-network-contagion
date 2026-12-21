@@ -1,0 +1,631 @@
+topology,outcome,model,family,mae_unit,fold,mae,r2,clipped,observations
+random,contagious_default_rate,controls,controls,percentage points,0,1.9896121560955788,0.008015373198526854,0,2100
+random,contagious_default_rate,controls,controls,percentage points,1,2.3902162596201517,0.02483833914638567,0,2100
+random,contagious_default_rate,controls,controls,percentage points,2,1.6985802279704425,0.10694851726743948,0,2100
+random,contagious_default_rate,controls,controls,percentage points,3,1.792649177763006,0.12792781788507535,0,2100
+random,contagious_default_rate,controls,controls,percentage points,4,2.068312963547325,0.16713030810391216,0,2100
+random,contagious_default_rate,hhi,linear,percentage points,0,2.0695115753367586,-0.16088010171422273,0,2100
+random,contagious_default_rate,hhi,linear,percentage points,1,2.458876611260034,-0.02595439897065166,0,2100
+random,contagious_default_rate,hhi,linear,percentage points,2,1.898210087009604,-0.08716961911629229,0,2100
+random,contagious_default_rate,hhi,linear,percentage points,3,2.1166997557241265,-0.10103583319367981,0,2100
+random,contagious_default_rate,hhi,linear,percentage points,4,2.205313819748862,-0.006952450045873082,0,2100
+random,contagious_default_rate,hhi,quadratic,percentage points,0,2.0715992721246206,-0.16095833187459463,0,2100
+random,contagious_default_rate,hhi,quadratic,percentage points,1,2.4551397363804446,-0.024094512587611083,0,2100
+random,contagious_default_rate,hhi,quadratic,percentage points,2,1.8977900071616975,-0.09058454915179581,0,2100
+random,contagious_default_rate,hhi,quadratic,percentage points,3,2.121914469221835,-0.1030765055000824,0,2100
+random,contagious_default_rate,hhi,quadratic,percentage points,4,2.2066243907212715,-0.005845742632170747,0,2100
+random,contagious_default_rate,hhi,cubic,percentage points,0,2.072256795594419,-0.16142084398269896,0,2100
+random,contagious_default_rate,hhi,cubic,percentage points,1,2.453872403308917,-0.023458809161860383,0,2100
+random,contagious_default_rate,hhi,cubic,percentage points,2,1.89929148240292,-0.09028404584330607,0,2100
+random,contagious_default_rate,hhi,cubic,percentage points,3,2.1265338114524504,-0.10440968621243507,0,2100
+random,contagious_default_rate,hhi,cubic,percentage points,4,2.207066601397942,-0.005551629486482135,0,2100
+random,contagious_default_rate,hhi,spline,percentage points,0,2.0766713591070287,-0.16113943569899924,0,2100
+random,contagious_default_rate,hhi,spline,percentage points,1,2.4528814419798937,-0.02302022251834135,0,2100
+random,contagious_default_rate,hhi,spline,percentage points,2,1.8957609689214667,-0.09371119599278477,0,2100
+random,contagious_default_rate,hhi,spline,percentage points,3,2.1288281687394193,-0.10569120652040875,0,2100
+random,contagious_default_rate,hhi,spline,percentage points,4,2.208245906249886,-0.0060962491724236845,0,2100
+random,contagious_default_rate,hhi,nested,percentage points,0,2.0695115753367586,-0.16088010171422273,0,2100
+random,contagious_default_rate,hhi,nested,percentage points,1,2.458876611260034,-0.02595439897065166,0,2100
+random,contagious_default_rate,hhi,nested,percentage points,2,1.898210087009604,-0.08716961911629229,0,2100
+random,contagious_default_rate,hhi,nested,percentage points,3,2.1166997557241265,-0.10103583319367981,0,2100
+random,contagious_default_rate,hhi,nested,percentage points,4,2.205313819748862,-0.006952450045873082,0,2100
+random,contagious_default_rate,gini,linear,percentage points,0,2.063926426102481,-0.16144136072199222,0,2100
+random,contagious_default_rate,gini,linear,percentage points,1,2.4610074708074743,-0.027674806647929096,0,2100
+random,contagious_default_rate,gini,linear,percentage points,2,1.9001031141197389,-0.08955993587127331,0,2100
+random,contagious_default_rate,gini,linear,percentage points,3,2.113870728784168,-0.09432765291253253,0,2100
+random,contagious_default_rate,gini,linear,percentage points,4,2.2050040458115303,-0.007449008197408791,0,2100
+random,contagious_default_rate,gini,quadratic,percentage points,0,2.064291470427932,-0.16124366561195558,0,2100
+random,contagious_default_rate,gini,quadratic,percentage points,1,2.4611307847157504,-0.02755634411293606,0,2100
+random,contagious_default_rate,gini,quadratic,percentage points,2,1.898767950929621,-0.08992508871314975,0,2100
+random,contagious_default_rate,gini,quadratic,percentage points,3,2.113469300722204,-0.09470418174793971,0,2100
+random,contagious_default_rate,gini,quadratic,percentage points,4,2.2053724735592106,-0.007500564627430428,0,2100
+random,contagious_default_rate,gini,cubic,percentage points,0,2.064477571342058,-0.1621181660783757,0,2100
+random,contagious_default_rate,gini,cubic,percentage points,1,2.458488602145666,-0.02660311354182121,0,2100
+random,contagious_default_rate,gini,cubic,percentage points,2,1.898235359303907,-0.08854023466130401,0,2100
+random,contagious_default_rate,gini,cubic,percentage points,3,2.1142637730372305,-0.09672715545835953,0,2100
+random,contagious_default_rate,gini,cubic,percentage points,4,2.207382121099351,-0.007660923447027068,0,2100
+random,contagious_default_rate,gini,spline,percentage points,0,2.0684597209260853,-0.16271524352513,0,2100
+random,contagious_default_rate,gini,spline,percentage points,1,2.458182797122822,-0.028042582211468936,0,2100
+random,contagious_default_rate,gini,spline,percentage points,2,1.8968427256287372,-0.09340682146874735,0,2100
+random,contagious_default_rate,gini,spline,percentage points,3,2.1178945577692114,-0.09846669298132693,0,2100
+random,contagious_default_rate,gini,spline,percentage points,4,2.208024473997668,-0.0076276492737086254,0,2100
+random,contagious_default_rate,gini,nested,percentage points,0,2.063926426102481,-0.16144136072199222,0,2100
+random,contagious_default_rate,gini,nested,percentage points,1,2.4610074708074743,-0.027674806647929096,0,2100
+random,contagious_default_rate,gini,nested,percentage points,2,1.9001031141197389,-0.08955993587127331,0,2100
+random,contagious_default_rate,gini,nested,percentage points,3,2.113870728784168,-0.09432765291253253,0,2100
+random,contagious_default_rate,gini,nested,percentage points,4,2.2050040458115303,-0.007449008197408791,0,2100
+random,contagious_default_rate,controls_hhi,linear,percentage points,0,1.9928858850526396,0.009456306333442743,0,2100
+random,contagious_default_rate,controls_hhi,linear,percentage points,1,2.388883651957604,0.0279679857805768,0,2100
+random,contagious_default_rate,controls_hhi,linear,percentage points,2,1.6992576367830365,0.11212712481839471,0,2100
+random,contagious_default_rate,controls_hhi,linear,percentage points,3,1.8114829513919055,0.10619537411212399,0,2100
+random,contagious_default_rate,controls_hhi,linear,percentage points,4,2.0667505634340984,0.16745236549973375,0,2100
+random,contagious_default_rate,controls_hhi,quadratic,percentage points,0,1.9921785509369172,0.010556807573833926,0,2100
+random,contagious_default_rate,controls_hhi,quadratic,percentage points,1,2.385031192077528,0.02932675385281247,0,2100
+random,contagious_default_rate,controls_hhi,quadratic,percentage points,2,1.6993369516242993,0.11006036456282864,0,2100
+random,contagious_default_rate,controls_hhi,quadratic,percentage points,3,1.8155741249150248,0.10457257511520313,0,2100
+random,contagious_default_rate,controls_hhi,quadratic,percentage points,4,2.0677730467577717,0.1680308143686956,0,2100
+random,contagious_default_rate,controls_hhi,cubic,percentage points,0,1.9923863209892045,0.010494323593683297,0,2100
+random,contagious_default_rate,controls_hhi,cubic,percentage points,1,2.384691962116076,0.029453333533678516,0,2100
+random,contagious_default_rate,controls_hhi,cubic,percentage points,2,1.6994003198707794,0.11006564804257069,0,2100
+random,contagious_default_rate,controls_hhi,cubic,percentage points,3,1.8160105247101654,0.1041140236296828,0,2100
+random,contagious_default_rate,controls_hhi,cubic,percentage points,4,2.068285995753001,0.1679903913363695,0,2100
+random,contagious_default_rate,controls_hhi,spline,percentage points,0,1.9966744518661121,0.011282255099616667,0,2100
+random,contagious_default_rate,controls_hhi,spline,percentage points,1,2.3855159066432545,0.03095402837919159,0,2100
+random,contagious_default_rate,controls_hhi,spline,percentage points,2,1.6966259527657452,0.10831790279225528,0,2100
+random,contagious_default_rate,controls_hhi,spline,percentage points,3,1.8146259655057668,0.10456021350176015,0,2100
+random,contagious_default_rate,controls_hhi,spline,percentage points,4,2.065049450868611,0.16899337284448857,0,2100
+random,contagious_default_rate,controls_hhi,nested,percentage points,0,1.9928858850526396,0.009456306333442743,0,2100
+random,contagious_default_rate,controls_hhi,nested,percentage points,1,2.388883651957604,0.0279679857805768,0,2100
+random,contagious_default_rate,controls_hhi,nested,percentage points,2,1.6992576367830365,0.11212712481839471,0,2100
+random,contagious_default_rate,controls_hhi,nested,percentage points,3,1.8114829513919055,0.10619537411212399,0,2100
+random,contagious_default_rate,controls_hhi,nested,percentage points,4,2.0667505634340984,0.16745236549973375,0,2100
+random,contagious_default_rate,controls_gini,linear,percentage points,0,1.9922730204907024,0.008375674159528002,0,2100
+random,contagious_default_rate,controls_gini,linear,percentage points,1,2.3902144653450756,0.026401232195392033,0,2100
+random,contagious_default_rate,controls_gini,linear,percentage points,2,1.6987071183285967,0.10992211548571651,0,2100
+random,contagious_default_rate,controls_gini,linear,percentage points,3,1.804056905045361,0.11252681375868911,0,2100
+random,contagious_default_rate,controls_gini,linear,percentage points,4,2.066436863853666,0.16721864991465019,0,2100
+random,contagious_default_rate,controls_gini,quadratic,percentage points,0,1.992421552246742,0.008753693085431724,0,2100
+random,contagious_default_rate,controls_gini,quadratic,percentage points,1,2.3902399955448193,0.02669895944087297,0,2100
+random,contagious_default_rate,controls_gini,quadratic,percentage points,2,1.6970455602229393,0.11005741542358072,0,2100
+random,contagious_default_rate,controls_gini,quadratic,percentage points,3,1.804774358576359,0.11204002622364728,0,2100
+random,contagious_default_rate,controls_gini,quadratic,percentage points,4,2.0670777466744337,0.16698608174325746,0,2100
+random,contagious_default_rate,controls_gini,cubic,percentage points,0,1.9901765301238776,0.009296563448801143,0,2100
+random,contagious_default_rate,controls_gini,cubic,percentage points,1,2.387837115901959,0.027371046147605438,0,2100
+random,contagious_default_rate,controls_gini,cubic,percentage points,2,1.699172988654613,0.11061777216020596,0,2100
+random,contagious_default_rate,controls_gini,cubic,percentage points,3,1.8101659522739626,0.10925648670824528,0,2100
+random,contagious_default_rate,controls_gini,cubic,percentage points,4,2.0675134750605078,0.1669167351098011,0,2100
+random,contagious_default_rate,controls_gini,spline,percentage points,0,1.99214076806533,0.009464744234104816,0,2100
+random,contagious_default_rate,controls_gini,spline,percentage points,1,2.387157813647569,0.02861607978172387,0,2100
+random,contagious_default_rate,controls_gini,spline,percentage points,2,1.6981689715982458,0.11002758668205781,0,2100
+random,contagious_default_rate,controls_gini,spline,percentage points,3,1.8100841546356665,0.10830344814380988,0,2100
+random,contagious_default_rate,controls_gini,spline,percentage points,4,2.066300444724587,0.16727302555158208,0,2100
+random,contagious_default_rate,controls_gini,nested,percentage points,0,1.9922730204907024,0.008375674159528002,0,2100
+random,contagious_default_rate,controls_gini,nested,percentage points,1,2.3902144653450756,0.026401232195392033,0,2100
+random,contagious_default_rate,controls_gini,nested,percentage points,2,1.6987071183285967,0.10992211548571651,0,2100
+random,contagious_default_rate,controls_gini,nested,percentage points,3,1.804056905045361,0.11252681375868911,0,2100
+random,contagious_default_rate,controls_gini,nested,percentage points,4,2.066436863853666,0.16721864991465019,0,2100
+random,unpaid_deposits_bn,controls,controls,USD millions,0,9.470479881886805,0.0019247009627222367,105,2100
+random,unpaid_deposits_bn,controls,controls,USD millions,1,8.676053837264595,0.04964531050803256,0,2100
+random,unpaid_deposits_bn,controls,controls,USD millions,2,7.185716765640544,-0.009126494191833423,105,2100
+random,unpaid_deposits_bn,controls,controls,USD millions,3,7.419639030412201,-0.004942338789745815,210,2100
+random,unpaid_deposits_bn,controls,controls,USD millions,4,9.833701257464153,0.09789173937282614,0,2100
+random,unpaid_deposits_bn,hhi,linear,USD millions,0,8.301052877369479,0.08342640283613423,0,2100
+random,unpaid_deposits_bn,hhi,linear,USD millions,1,9.274676304062893,0.025873266166557385,0,2100
+random,unpaid_deposits_bn,hhi,linear,USD millions,2,8.009133486443167,-0.11379920496077145,0,2100
+random,unpaid_deposits_bn,hhi,linear,USD millions,3,7.672471441365401,0.11154960519625268,0,2100
+random,unpaid_deposits_bn,hhi,linear,USD millions,4,10.219526851751391,0.025301703983636847,0,2100
+random,unpaid_deposits_bn,hhi,quadratic,USD millions,0,8.240654793741985,0.08605845273277579,0,2100
+random,unpaid_deposits_bn,hhi,quadratic,USD millions,1,9.202556904256264,0.04213797142379683,0,2100
+random,unpaid_deposits_bn,hhi,quadratic,USD millions,2,8.064969043023629,-0.13287658626376775,0,2100
+random,unpaid_deposits_bn,hhi,quadratic,USD millions,3,7.695599168776864,0.09203186911489725,0,2100
+random,unpaid_deposits_bn,hhi,quadratic,USD millions,4,10.21674596087785,0.030856110014092164,0,2100
+random,unpaid_deposits_bn,hhi,cubic,USD millions,0,8.20199439309739,0.08930460261560691,0,2100
+random,unpaid_deposits_bn,hhi,cubic,USD millions,1,9.141197501194833,0.049914008585599245,0,2100
+random,unpaid_deposits_bn,hhi,cubic,USD millions,2,8.07443505473297,-0.13313372047902794,0,2100
+random,unpaid_deposits_bn,hhi,cubic,USD millions,3,7.739364414497748,0.08413702086405772,3,2100
+random,unpaid_deposits_bn,hhi,cubic,USD millions,4,10.197702557537413,0.03402300735011199,0,2100
+random,unpaid_deposits_bn,hhi,spline,USD millions,0,8.20114704934011,0.08931373850330993,0,2100
+random,unpaid_deposits_bn,hhi,spline,USD millions,1,9.136009061135844,0.04988180686503396,0,2100
+random,unpaid_deposits_bn,hhi,spline,USD millions,2,8.07235406263159,-0.1334449213702369,0,2100
+random,unpaid_deposits_bn,hhi,spline,USD millions,3,7.743876763509238,0.08458917891018203,3,2100
+random,unpaid_deposits_bn,hhi,spline,USD millions,4,10.213134123461167,0.03381458858538,0,2100
+random,unpaid_deposits_bn,hhi,nested,USD millions,0,8.301052877369479,0.08342640283613423,0,2100
+random,unpaid_deposits_bn,hhi,nested,USD millions,1,9.274676304062893,0.025873266166557385,0,2100
+random,unpaid_deposits_bn,hhi,nested,USD millions,2,8.009133486443167,-0.11379920496077145,0,2100
+random,unpaid_deposits_bn,hhi,nested,USD millions,3,7.672471441365401,0.11154960519625268,0,2100
+random,unpaid_deposits_bn,hhi,nested,USD millions,4,10.219526851751391,0.025301703983636847,0,2100
+random,unpaid_deposits_bn,gini,linear,USD millions,0,8.304561930452385,0.08062241301656625,0,2100
+random,unpaid_deposits_bn,gini,linear,USD millions,1,9.140965244628376,0.05488620956989776,0,2100
+random,unpaid_deposits_bn,gini,linear,USD millions,2,8.06621937661117,-0.13727394566211326,0,2100
+random,unpaid_deposits_bn,gini,linear,USD millions,3,7.68638475043504,0.0934349015270699,0,2100
+random,unpaid_deposits_bn,gini,linear,USD millions,4,10.244995055784864,0.028046445902337402,0,2100
+random,unpaid_deposits_bn,gini,quadratic,USD millions,0,8.220565121222446,0.0949454669859533,0,2100
+random,unpaid_deposits_bn,gini,quadratic,USD millions,1,9.100539491650489,0.05215925683627809,0,2100
+random,unpaid_deposits_bn,gini,quadratic,USD millions,2,8.063669906862613,-0.13123310493064388,0,2100
+random,unpaid_deposits_bn,gini,quadratic,USD millions,3,7.639817403767735,0.10956117361905837,0,2100
+random,unpaid_deposits_bn,gini,quadratic,USD millions,4,10.207400747976115,0.03273753421220349,0,2100
+random,unpaid_deposits_bn,gini,cubic,USD millions,0,8.218083228549002,0.09477106141629754,0,2100
+random,unpaid_deposits_bn,gini,cubic,USD millions,1,9.107948059304203,0.051016344337143193,0,2100
+random,unpaid_deposits_bn,gini,cubic,USD millions,2,8.063581901147378,-0.13123289677060157,0,2100
+random,unpaid_deposits_bn,gini,cubic,USD millions,3,7.643630489318739,0.10880315422500708,0,2100
+random,unpaid_deposits_bn,gini,cubic,USD millions,4,10.210138961815208,0.03271375482459926,0,2100
+random,unpaid_deposits_bn,gini,spline,USD millions,0,8.204111827771289,0.09216819391483988,0,2100
+random,unpaid_deposits_bn,gini,spline,USD millions,1,9.099359754356184,0.052927960585360645,0,2100
+random,unpaid_deposits_bn,gini,spline,USD millions,2,8.063738487945784,-0.13419175715765275,0,2100
+random,unpaid_deposits_bn,gini,spline,USD millions,3,7.661868923089142,0.10514839208212612,0,2100
+random,unpaid_deposits_bn,gini,spline,USD millions,4,10.204730191848034,0.03383801472101522,0,2100
+random,unpaid_deposits_bn,gini,nested,USD millions,0,8.304561930452385,0.08062241301656625,0,2100
+random,unpaid_deposits_bn,gini,nested,USD millions,1,9.140965244628376,0.05488620956989776,0,2100
+random,unpaid_deposits_bn,gini,nested,USD millions,2,8.06621937661117,-0.13727394566211326,0,2100
+random,unpaid_deposits_bn,gini,nested,USD millions,3,7.68638475043504,0.0934349015270699,0,2100
+random,unpaid_deposits_bn,gini,nested,USD millions,4,10.244995055784864,0.028046445902337402,0,2100
+random,unpaid_deposits_bn,controls_hhi,linear,USD millions,0,8.973072345775648,0.10536178818098674,70,2100
+random,unpaid_deposits_bn,controls_hhi,linear,USD millions,1,8.728498441195407,0.08503445047043923,93,2100
+random,unpaid_deposits_bn,controls_hhi,linear,USD millions,2,7.173831286909867,-0.0018640994944263412,178,2100
+random,unpaid_deposits_bn,controls_hhi,linear,USD millions,3,7.066838206624121,0.1338504316434348,266,2100
+random,unpaid_deposits_bn,controls_hhi,linear,USD millions,4,9.57108232653466,0.13622749855359806,0,2100
+random,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,0,8.93536784258073,0.11168628926956548,62,2100
+random,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,1,8.664665308236126,0.09999401071215563,99,2100
+random,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,2,7.289716548713726,-0.013607488406481627,170,2100
+random,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,3,7.183562945381379,0.11893922005364,316,2100
+random,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,4,9.563150115373318,0.141301068418897,0,2100
+random,unpaid_deposits_bn,controls_hhi,cubic,USD millions,0,8.8942611499484,0.11534634582657433,65,2100
+random,unpaid_deposits_bn,controls_hhi,cubic,USD millions,1,8.610408627238495,0.10547606855502456,105,2100
+random,unpaid_deposits_bn,controls_hhi,cubic,USD millions,2,7.275232378644552,-0.01581511592305418,178,2100
+random,unpaid_deposits_bn,controls_hhi,cubic,USD millions,3,7.1976021054740285,0.1148503733701619,342,2100
+random,unpaid_deposits_bn,controls_hhi,cubic,USD millions,4,9.536834917217284,0.14374571298707128,0,2100
+random,unpaid_deposits_bn,controls_hhi,spline,USD millions,0,8.905839646066097,0.11440987056609875,65,2100
+random,unpaid_deposits_bn,controls_hhi,spline,USD millions,1,8.60606888307193,0.10574082334400825,96,2100
+random,unpaid_deposits_bn,controls_hhi,spline,USD millions,2,7.276671959815406,-0.015665090751412425,181,2100
+random,unpaid_deposits_bn,controls_hhi,spline,USD millions,3,7.193867167065915,0.1159433851951659,334,2100
+random,unpaid_deposits_bn,controls_hhi,spline,USD millions,4,9.535054331745938,0.14382487532700838,0,2100
+random,unpaid_deposits_bn,controls_hhi,nested,USD millions,0,8.973072345775648,0.10536178818098674,70,2100
+random,unpaid_deposits_bn,controls_hhi,nested,USD millions,1,8.728498441195407,0.08503445047043923,93,2100
+random,unpaid_deposits_bn,controls_hhi,nested,USD millions,2,7.173831286909867,-0.0018640994944263412,178,2100
+random,unpaid_deposits_bn,controls_hhi,nested,USD millions,3,7.066838206624121,0.1338504316434348,266,2100
+random,unpaid_deposits_bn,controls_hhi,nested,USD millions,4,9.57108232653466,0.13622749855359806,0,2100
+random,unpaid_deposits_bn,controls_gini,linear,USD millions,0,9.017852401102624,0.10375102186268281,75,2100
+random,unpaid_deposits_bn,controls_gini,linear,USD millions,1,8.606753341341701,0.10991724616847387,82,2100
+random,unpaid_deposits_bn,controls_gini,linear,USD millions,2,7.330400071855673,-0.013075383053151146,184,2100
+random,unpaid_deposits_bn,controls_gini,linear,USD millions,3,7.175573654777051,0.11906517166249764,309,2100
+random,unpaid_deposits_bn,controls_gini,linear,USD millions,4,9.612083394194348,0.13856887292488929,12,2100
+random,unpaid_deposits_bn,controls_gini,quadratic,USD millions,0,8.913233465239008,0.11706240835197612,65,2100
+random,unpaid_deposits_bn,controls_gini,quadratic,USD millions,1,8.586427728120462,0.1074102099572889,109,2100
+random,unpaid_deposits_bn,controls_gini,quadratic,USD millions,2,7.273963096623671,-0.014818173180324523,172,2100
+random,unpaid_deposits_bn,controls_gini,quadratic,USD millions,3,7.109032154201729,0.13373466738247364,340,2100
+random,unpaid_deposits_bn,controls_gini,quadratic,USD millions,4,9.556597872721865,0.14300013164481684,0,2100
+random,unpaid_deposits_bn,controls_gini,cubic,USD millions,0,8.917859844460517,0.11694671106031407,65,2100
+random,unpaid_deposits_bn,controls_gini,cubic,USD millions,1,8.587228610804674,0.1064528477765978,109,2100
+random,unpaid_deposits_bn,controls_gini,cubic,USD millions,2,7.275793905033459,-0.014954561980099923,171,2100
+random,unpaid_deposits_bn,controls_gini,cubic,USD millions,3,7.113468851977382,0.13300873605434604,323,2100
+random,unpaid_deposits_bn,controls_gini,cubic,USD millions,4,9.556987986142172,0.14299215143897825,0,2100
+random,unpaid_deposits_bn,controls_gini,spline,USD millions,0,8.91583585347859,0.11589664088602702,67,2100
+random,unpaid_deposits_bn,controls_gini,spline,USD millions,1,8.57202014313707,0.10887370880188074,92,2100
+random,unpaid_deposits_bn,controls_gini,spline,USD millions,2,7.27252549935228,-0.01534044495106146,177,2100
+random,unpaid_deposits_bn,controls_gini,spline,USD millions,3,7.132582604141034,0.12964724288796692,315,2100
+random,unpaid_deposits_bn,controls_gini,spline,USD millions,4,9.546037901714058,0.14462510181308363,0,2100
+random,unpaid_deposits_bn,controls_gini,nested,USD millions,0,9.017852401102624,0.10375102186268281,75,2100
+random,unpaid_deposits_bn,controls_gini,nested,USD millions,1,8.606753341341701,0.10991724616847387,82,2100
+random,unpaid_deposits_bn,controls_gini,nested,USD millions,2,7.330400071855673,-0.013075383053151146,184,2100
+random,unpaid_deposits_bn,controls_gini,nested,USD millions,3,7.175573654777051,0.11906517166249764,309,2100
+random,unpaid_deposits_bn,controls_gini,nested,USD millions,4,9.612083394194348,0.13856887292488929,12,2100
+random,normalised_unpaid_deposits,controls,controls,parts per million,0,13.861920089849184,-0.0057608433329428,105,2100
+random,normalised_unpaid_deposits,controls,controls,parts per million,1,12.290004645870527,0.05863633465031737,0,2100
+random,normalised_unpaid_deposits,controls,controls,parts per million,2,10.430834429365945,0.023099812872795278,210,2100
+random,normalised_unpaid_deposits,controls,controls,parts per million,3,10.735680728228667,0.020949182537599698,210,2100
+random,normalised_unpaid_deposits,controls,controls,parts per million,4,14.89581833492151,0.10132848588529453,0,2100
+random,normalised_unpaid_deposits,hhi,linear,parts per million,0,11.895387553491645,0.0834852664261162,0,2100
+random,normalised_unpaid_deposits,hhi,linear,parts per million,1,13.206646306170724,0.025832719997854192,0,2100
+random,normalised_unpaid_deposits,hhi,linear,parts per million,2,11.87441148474509,-0.10585469889653121,0,2100
+random,normalised_unpaid_deposits,hhi,linear,parts per million,3,11.339045925680365,0.10721177882148991,0,2100
+random,normalised_unpaid_deposits,hhi,linear,parts per million,4,15.62504001938439,0.01735776804144995,0,2100
+random,normalised_unpaid_deposits,hhi,quadratic,parts per million,0,11.83307084040559,0.08697417022034437,0,2100
+random,normalised_unpaid_deposits,hhi,quadratic,parts per million,1,13.104402439626313,0.04280744088415578,0,2100
+random,normalised_unpaid_deposits,hhi,quadratic,parts per million,2,11.940695779863086,-0.12340297488161744,0,2100
+random,normalised_unpaid_deposits,hhi,quadratic,parts per million,3,11.393872928917723,0.08927161881196843,0,2100
+random,normalised_unpaid_deposits,hhi,quadratic,parts per million,4,15.614218835020305,0.022000169181515927,0,2100
+random,normalised_unpaid_deposits,hhi,cubic,parts per million,0,11.77962805934397,0.09082177676389169,0,2100
+random,normalised_unpaid_deposits,hhi,cubic,parts per million,1,13.010926806445688,0.051100520995197685,0,2100
+random,normalised_unpaid_deposits,hhi,cubic,parts per million,2,11.956257375572434,-0.1235121210169372,0,2100
+random,normalised_unpaid_deposits,hhi,cubic,parts per million,3,11.469041244995806,0.08133101661826192,3,2100
+random,normalised_unpaid_deposits,hhi,cubic,parts per million,4,15.591033040504245,0.024993528167983947,0,2100
+random,normalised_unpaid_deposits,hhi,spline,parts per million,0,11.773777793485593,0.0909402248386465,0,2100
+random,normalised_unpaid_deposits,hhi,spline,parts per million,1,13.002098334361873,0.05095856823696754,0,2100
+random,normalised_unpaid_deposits,hhi,spline,parts per million,2,11.95569980347417,-0.1234603404197443,0,2100
+random,normalised_unpaid_deposits,hhi,spline,parts per million,3,11.47604736655681,0.08172642233222183,4,2100
+random,normalised_unpaid_deposits,hhi,spline,parts per million,4,15.625410163783679,0.024741241279554127,0,2100
+random,normalised_unpaid_deposits,hhi,nested,parts per million,0,11.895387553491645,0.0834852664261162,0,2100
+random,normalised_unpaid_deposits,hhi,nested,parts per million,1,13.206646306170724,0.025832719997854192,0,2100
+random,normalised_unpaid_deposits,hhi,nested,parts per million,2,11.87441148474509,-0.10585469889653121,0,2100
+random,normalised_unpaid_deposits,hhi,nested,parts per million,3,11.339045925680365,0.10721177882148991,0,2100
+random,normalised_unpaid_deposits,hhi,nested,parts per million,4,15.62504001938439,0.01735776804144995,0,2100
+random,normalised_unpaid_deposits,gini,linear,parts per million,0,11.929647632018199,0.08105973195162453,0,2100
+random,normalised_unpaid_deposits,gini,linear,parts per million,1,13.02105190141802,0.05617633355435825,0,2100
+random,normalised_unpaid_deposits,gini,linear,parts per million,2,11.933471929239765,-0.12781458484710484,0,2100
+random,normalised_unpaid_deposits,gini,linear,parts per million,3,11.378793599155777,0.0907655808456298,0,2100
+random,normalised_unpaid_deposits,gini,linear,parts per million,4,15.65734982813712,0.01924372162611654,0,2100
+random,normalised_unpaid_deposits,gini,quadratic,parts per million,0,11.787200531634872,0.09557854343743011,0,2100
+random,normalised_unpaid_deposits,gini,quadratic,parts per million,1,12.958397397531977,0.052763501430871496,0,2100
+random,normalised_unpaid_deposits,gini,quadratic,parts per million,2,11.941546854676968,-0.12191501738748145,0,2100
+random,normalised_unpaid_deposits,gini,quadratic,parts per million,3,11.309307203687148,0.10624740393734156,0,2100
+random,normalised_unpaid_deposits,gini,quadratic,parts per million,4,15.61071593837921,0.02377606835185142,0,2100
+random,normalised_unpaid_deposits,gini,cubic,parts per million,0,11.78382304852452,0.09546917290867774,0,2100
+random,normalised_unpaid_deposits,gini,cubic,parts per million,1,12.967516253423359,0.051772414984905035,0,2100
+random,normalised_unpaid_deposits,gini,cubic,parts per million,2,11.942526698070765,-0.12190627136842269,0,2100
+random,normalised_unpaid_deposits,gini,cubic,parts per million,3,11.317574858334298,0.10545904055315347,0,2100
+random,normalised_unpaid_deposits,gini,cubic,parts per million,4,15.617992993507238,0.02370536389113842,0,2100
+random,normalised_unpaid_deposits,gini,spline,parts per million,0,11.773932137362186,0.09380877900733053,0,2100
+random,normalised_unpaid_deposits,gini,spline,parts per million,1,12.953504983290108,0.05382559942148757,0,2100
+random,normalised_unpaid_deposits,gini,spline,parts per million,2,11.94404930801453,-0.12447810675178239,0,2100
+random,normalised_unpaid_deposits,gini,spline,parts per million,3,11.355162953958539,0.10123889377726514,0,2100
+random,normalised_unpaid_deposits,gini,spline,parts per million,4,15.614495822567076,0.024625978048443686,0,2100
+random,normalised_unpaid_deposits,gini,nested,parts per million,0,11.929647632018199,0.08105973195162453,0,2100
+random,normalised_unpaid_deposits,gini,nested,parts per million,1,13.02105190141802,0.05617633355435825,0,2100
+random,normalised_unpaid_deposits,gini,nested,parts per million,2,11.933471929239765,-0.12781458484710484,0,2100
+random,normalised_unpaid_deposits,gini,nested,parts per million,3,11.378793599155777,0.0907655808456298,0,2100
+random,normalised_unpaid_deposits,gini,nested,parts per million,4,15.65734982813712,0.01924372162611654,0,2100
+random,normalised_unpaid_deposits,controls_hhi,linear,parts per million,0,13.051834076973684,0.09166179918162831,75,2100
+random,normalised_unpaid_deposits,controls_hhi,linear,parts per million,1,12.340605575131775,0.09384536032207058,110,2100
+random,normalised_unpaid_deposits,controls_hhi,linear,parts per million,2,10.481130074812233,0.030439705327038324,196,2100
+random,normalised_unpaid_deposits,controls_hhi,linear,parts per million,3,10.293367827026785,0.15260963060148314,371,2100
+random,normalised_unpaid_deposits,controls_hhi,linear,parts per million,4,14.521387418853218,0.13614180952118293,0,2100
+random,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,0,13.002176153619224,0.09920638710578522,92,2100
+random,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,1,12.245807116502398,0.10937578729648112,110,2100
+random,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,2,10.67156238069052,0.020360061344909308,210,2100
+random,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,3,10.443941253285095,0.13998032571864594,377,2100
+random,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,4,14.526552310064552,0.14031750711391378,0,2100
+random,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,0,12.944720850464336,0.10360175910022384,70,2100
+random,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,1,12.167878967044468,0.11493680326553213,117,2100
+random,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,2,10.641657107033753,0.018101661431041083,189,2100
+random,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,3,10.483626230364907,0.13609050243588638,371,2100
+random,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,4,14.483912903483327,0.1426027139713555,0,2100
+random,normalised_unpaid_deposits,controls_hhi,spline,parts per million,0,12.966662169815129,0.10231843144427266,70,2100
+random,normalised_unpaid_deposits,controls_hhi,spline,parts per million,1,12.16199105278845,0.11509053012381643,116,2100
+random,normalised_unpaid_deposits,controls_hhi,spline,parts per million,2,10.643618622842183,0.018328143023563892,204,2100
+random,normalised_unpaid_deposits,controls_hhi,spline,parts per million,3,10.477430278893621,0.13709483261892785,369,2100
+random,normalised_unpaid_deposits,controls_hhi,spline,parts per million,4,14.483524120381256,0.1426263785331504,0,2100
+random,normalised_unpaid_deposits,controls_hhi,nested,parts per million,0,13.051834076973684,0.09166179918162831,75,2100
+random,normalised_unpaid_deposits,controls_hhi,nested,parts per million,1,12.340605575131775,0.09384536032207058,110,2100
+random,normalised_unpaid_deposits,controls_hhi,nested,parts per million,2,10.481130074812233,0.030439705327038324,196,2100
+random,normalised_unpaid_deposits,controls_hhi,nested,parts per million,3,10.293367827026785,0.15260963060148314,371,2100
+random,normalised_unpaid_deposits,controls_hhi,nested,parts per million,4,14.521387418853218,0.13614180952118293,0,2100
+random,normalised_unpaid_deposits,controls_gini,linear,parts per million,0,13.12299120432864,0.0906896003686305,107,2100
+random,normalised_unpaid_deposits,controls_gini,linear,parts per million,1,12.15855668643763,0.11948111521190008,98,2100
+random,normalised_unpaid_deposits,controls_gini,linear,parts per million,2,10.707640936040153,0.02151581132996605,212,2100
+random,normalised_unpaid_deposits,controls_gini,linear,parts per million,3,10.415607751729985,0.13990283211501664,349,2100
+random,normalised_unpaid_deposits,controls_gini,linear,parts per million,4,14.59017187398714,0.13766333636624561,49,2100
+random,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,0,12.960317441003758,0.10421257557992814,70,2100
+random,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,1,12.134971621523269,0.11645530922772995,115,2100
+random,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,2,10.640345477716192,0.01919354036127796,186,2100
+random,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,3,10.342196442143972,0.15405474135958808,364,2100
+random,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,4,14.512918993729771,0.14187173931988428,0,2100
+random,normalised_unpaid_deposits,controls_gini,cubic,parts per million,0,12.971208035924802,0.10392162186685527,70,2100
+random,normalised_unpaid_deposits,controls_gini,cubic,parts per million,1,12.138489006344898,0.11563876125208727,114,2100
+random,normalised_unpaid_deposits,controls_gini,cubic,parts per million,2,10.644347694493973,0.018990591686203095,186,2100
+random,normalised_unpaid_deposits,controls_gini,cubic,parts per million,3,10.348057235146594,0.15334641289677808,376,2100
+random,normalised_unpaid_deposits,controls_gini,cubic,parts per million,4,14.515272680206223,0.14182383114436137,0,2100
+random,normalised_unpaid_deposits,controls_gini,spline,parts per million,0,12.975294540207377,0.10357440138306062,77,2100
+random,normalised_unpaid_deposits,controls_gini,spline,parts per million,1,12.119274606743401,0.11803822467293057,115,2100
+random,normalised_unpaid_deposits,controls_gini,spline,parts per million,2,10.640423023448959,0.01868590198344966,200,2100
+random,normalised_unpaid_deposits,controls_gini,spline,parts per million,3,10.387643589765757,0.1493600665929269,379,2100
+random,normalised_unpaid_deposits,controls_gini,spline,parts per million,4,14.497335176771564,0.1432799538719266,0,2100
+random,normalised_unpaid_deposits,controls_gini,nested,parts per million,0,13.12299120432864,0.0906896003686305,107,2100
+random,normalised_unpaid_deposits,controls_gini,nested,parts per million,1,12.15855668643763,0.11948111521190008,98,2100
+random,normalised_unpaid_deposits,controls_gini,nested,parts per million,2,10.707640936040153,0.02151581132996605,212,2100
+random,normalised_unpaid_deposits,controls_gini,nested,parts per million,3,10.415607751729985,0.13990283211501664,349,2100
+random,normalised_unpaid_deposits,controls_gini,nested,parts per million,4,14.59017187398714,0.13766333636624561,49,2100
+core_periphery,contagious_default_rate,controls,controls,percentage points,0,1.7229015899279783,0.021993841171774497,0,2100
+core_periphery,contagious_default_rate,controls,controls,percentage points,1,1.6469838523936884,0.0200363188813093,0,2100
+core_periphery,contagious_default_rate,controls,controls,percentage points,2,1.2742309557804226,0.17891737613773318,0,2100
+core_periphery,contagious_default_rate,controls,controls,percentage points,3,1.404874455826476,0.13414871538244189,0,2100
+core_periphery,contagious_default_rate,controls,controls,percentage points,4,1.7453789870592324,0.11972854913506714,0,2100
+core_periphery,contagious_default_rate,hhi,linear,percentage points,0,1.6449778302821885,0.06730060040886288,7,2100
+core_periphery,contagious_default_rate,hhi,linear,percentage points,1,1.600347075824015,0.11740690163529255,4,2100
+core_periphery,contagious_default_rate,hhi,linear,percentage points,2,1.275616247037062,0.06759829811959017,3,2100
+core_periphery,contagious_default_rate,hhi,linear,percentage points,3,1.5216268333821403,0.02225007331018214,4,2100
+core_periphery,contagious_default_rate,hhi,linear,percentage points,4,1.7513618215168711,0.07189315307385191,5,2100
+core_periphery,contagious_default_rate,hhi,quadratic,percentage points,0,1.6456544852265684,0.07353665203950677,0,2100
+core_periphery,contagious_default_rate,hhi,quadratic,percentage points,1,1.5907653225915566,0.13232670468135188,0,2100
+core_periphery,contagious_default_rate,hhi,quadratic,percentage points,2,1.2718091534784193,0.07778221763883664,0,2100
+core_periphery,contagious_default_rate,hhi,quadratic,percentage points,3,1.514673542329953,0.026104619217468317,0,2100
+core_periphery,contagious_default_rate,hhi,quadratic,percentage points,4,1.7416084859381027,0.0780495106900172,0,2100
+core_periphery,contagious_default_rate,hhi,cubic,percentage points,0,1.6407351251609827,0.07461024844949771,0,2100
+core_periphery,contagious_default_rate,hhi,cubic,percentage points,1,1.5884282705470958,0.13476619645468546,0,2100
+core_periphery,contagious_default_rate,hhi,cubic,percentage points,2,1.270970202340899,0.07595559576649036,0,2100
+core_periphery,contagious_default_rate,hhi,cubic,percentage points,3,1.5093044898445047,0.029478264430800927,0,2100
+core_periphery,contagious_default_rate,hhi,cubic,percentage points,4,1.7400155403379203,0.07804309760163297,0,2100
+core_periphery,contagious_default_rate,hhi,spline,percentage points,0,1.6481660969402907,0.07002407000962907,0,2100
+core_periphery,contagious_default_rate,hhi,spline,percentage points,1,1.593414457454358,0.13168363427739438,0,2100
+core_periphery,contagious_default_rate,hhi,spline,percentage points,2,1.2791200533450608,0.06666109026699518,0,2100
+core_periphery,contagious_default_rate,hhi,spline,percentage points,3,1.5107126621131153,0.028929412239280472,0,2100
+core_periphery,contagious_default_rate,hhi,spline,percentage points,4,1.7418015133374747,0.0787401021235895,0,2100
+core_periphery,contagious_default_rate,hhi,nested,percentage points,0,1.6449778302821885,0.06730060040886288,7,2100
+core_periphery,contagious_default_rate,hhi,nested,percentage points,1,1.600347075824015,0.11740690163529255,4,2100
+core_periphery,contagious_default_rate,hhi,nested,percentage points,2,1.275616247037062,0.06759829811959017,3,2100
+core_periphery,contagious_default_rate,hhi,nested,percentage points,3,1.5216268333821403,0.02225007331018214,4,2100
+core_periphery,contagious_default_rate,hhi,nested,percentage points,4,1.7513618215168711,0.07189315307385191,5,2100
+core_periphery,contagious_default_rate,gini,linear,percentage points,0,1.6436520913677268,0.07250591248603988,0,2100
+core_periphery,contagious_default_rate,gini,linear,percentage points,1,1.5860124945990033,0.13725800205715422,0,2100
+core_periphery,contagious_default_rate,gini,linear,percentage points,2,1.2763617486983099,0.0697959468311895,0,2100
+core_periphery,contagious_default_rate,gini,linear,percentage points,3,1.4952706473287407,0.04492080102787277,0,2100
+core_periphery,contagious_default_rate,gini,linear,percentage points,4,1.736906628485319,0.07771886092209113,0,2100
+core_periphery,contagious_default_rate,gini,quadratic,percentage points,0,1.6405112872866952,0.07491128231003674,0,2100
+core_periphery,contagious_default_rate,gini,quadratic,percentage points,1,1.5869615715449819,0.13652035274178653,0,2100
+core_periphery,contagious_default_rate,gini,quadratic,percentage points,2,1.2763291885311583,0.07284346380948914,0,2100
+core_periphery,contagious_default_rate,gini,quadratic,percentage points,3,1.5037312659226072,0.037256954875028,0,2100
+core_periphery,contagious_default_rate,gini,quadratic,percentage points,4,1.738883320420631,0.07881449094076232,0,2100
+core_periphery,contagious_default_rate,gini,cubic,percentage points,0,1.6406839802432527,0.07483950125020311,0,2100
+core_periphery,contagious_default_rate,gini,cubic,percentage points,1,1.5875208797746092,0.13641854989190694,0,2100
+core_periphery,contagious_default_rate,gini,cubic,percentage points,2,1.2796410249940355,0.07023144076597676,0,2100
+core_periphery,contagious_default_rate,gini,cubic,percentage points,3,1.5058755385969522,0.032759948314868725,0,2100
+core_periphery,contagious_default_rate,gini,cubic,percentage points,4,1.7391362839741593,0.07879815111297461,0,2100
+core_periphery,contagious_default_rate,gini,spline,percentage points,0,1.640891294325419,0.07480294109434016,0,2100
+core_periphery,contagious_default_rate,gini,spline,percentage points,1,1.5880580541484608,0.13614555068601986,0,2100
+core_periphery,contagious_default_rate,gini,spline,percentage points,2,1.2803885105518096,0.06790739354131725,0,2100
+core_periphery,contagious_default_rate,gini,spline,percentage points,3,1.50975605177699,0.026491361746173947,0,2100
+core_periphery,contagious_default_rate,gini,spline,percentage points,4,1.740770620500311,0.07878746768169353,0,2100
+core_periphery,contagious_default_rate,gini,nested,percentage points,0,1.6436520913677268,0.07250591248603988,0,2100
+core_periphery,contagious_default_rate,gini,nested,percentage points,1,1.5860124945990033,0.13725800205715422,0,2100
+core_periphery,contagious_default_rate,gini,nested,percentage points,2,1.2763617486983099,0.0697959468311895,0,2100
+core_periphery,contagious_default_rate,gini,nested,percentage points,3,1.4952706473287407,0.04492080102787277,0,2100
+core_periphery,contagious_default_rate,gini,nested,percentage points,4,1.736906628485319,0.07771886092209113,0,2100
+core_periphery,contagious_default_rate,controls_hhi,linear,percentage points,0,1.5589223571052633,0.16378412728249703,61,2100
+core_periphery,contagious_default_rate,controls_hhi,linear,percentage points,1,1.5225838046091364,0.1521233927703719,94,2100
+core_periphery,contagious_default_rate,controls_hhi,linear,percentage points,2,1.1862067881970801,0.28698700324063875,113,2100
+core_periphery,contagious_default_rate,controls_hhi,linear,percentage points,3,1.2947944860617833,0.2168053327194368,176,2100
+core_periphery,contagious_default_rate,controls_hhi,linear,percentage points,4,1.6901670313806356,0.19397880912288856,69,2100
+core_periphery,contagious_default_rate,controls_hhi,quadratic,percentage points,0,1.55430574752214,0.16959824275135515,44,2100
+core_periphery,contagious_default_rate,controls_hhi,quadratic,percentage points,1,1.5173274307411027,0.16417639533738004,59,2100
+core_periphery,contagious_default_rate,controls_hhi,quadratic,percentage points,2,1.191749668232777,0.2918365863844713,92,2100
+core_periphery,contagious_default_rate,controls_hhi,quadratic,percentage points,3,1.2779310675450528,0.22172497211480846,177,2100
+core_periphery,contagious_default_rate,controls_hhi,quadratic,percentage points,4,1.6872865275348314,0.1992867691561757,6,2100
+core_periphery,contagious_default_rate,controls_hhi,cubic,percentage points,0,1.5530261630212376,0.1705494922125651,52,2100
+core_periphery,contagious_default_rate,controls_hhi,cubic,percentage points,1,1.5152971165547309,0.16680023610730044,69,2100
+core_periphery,contagious_default_rate,controls_hhi,cubic,percentage points,2,1.19754831166506,0.290364784388613,90,2100
+core_periphery,contagious_default_rate,controls_hhi,cubic,percentage points,3,1.2749838864512097,0.2234421995889161,182,2100
+core_periphery,contagious_default_rate,controls_hhi,cubic,percentage points,4,1.69044154777972,0.19945096756482683,5,2100
+core_periphery,contagious_default_rate,controls_hhi,spline,percentage points,0,1.5635094946686836,0.1639735585802835,48,2100
+core_periphery,contagious_default_rate,controls_hhi,spline,percentage points,1,1.5175775147528845,0.16548535363029626,64,2100
+core_periphery,contagious_default_rate,controls_hhi,spline,percentage points,2,1.2043473336860484,0.2818184463927591,87,2100
+core_periphery,contagious_default_rate,controls_hhi,spline,percentage points,3,1.275201184531031,0.22134926654295917,181,2100
+core_periphery,contagious_default_rate,controls_hhi,spline,percentage points,4,1.6892449526340767,0.20031781042522478,4,2100
+core_periphery,contagious_default_rate,controls_hhi,nested,percentage points,0,1.5589223571052633,0.16378412728249703,61,2100
+core_periphery,contagious_default_rate,controls_hhi,nested,percentage points,1,1.5225838046091364,0.1521233927703719,94,2100
+core_periphery,contagious_default_rate,controls_hhi,nested,percentage points,2,1.1862067881970801,0.28698700324063875,113,2100
+core_periphery,contagious_default_rate,controls_hhi,nested,percentage points,3,1.2947944860617833,0.2168053327194368,176,2100
+core_periphery,contagious_default_rate,controls_hhi,nested,percentage points,4,1.6901670313806356,0.19397880912288856,69,2100
+core_periphery,contagious_default_rate,controls_gini,linear,percentage points,0,1.5629672602459517,0.16526610905304007,45,2100
+core_periphery,contagious_default_rate,controls_gini,linear,percentage points,1,1.5181408615752143,0.1674662002094549,60,2100
+core_periphery,contagious_default_rate,controls_gini,linear,percentage points,2,1.2110781042088958,0.281094974533164,92,2100
+core_periphery,contagious_default_rate,controls_gini,linear,percentage points,3,1.2620573646190745,0.2367012129327436,151,2100
+core_periphery,contagious_default_rate,controls_gini,linear,percentage points,4,1.6888826139486748,0.19933629961633836,0,2100
+core_periphery,contagious_default_rate,controls_gini,quadratic,percentage points,0,1.558454484227257,0.16846603428553686,51,2100
+core_periphery,contagious_default_rate,controls_gini,quadratic,percentage points,1,1.5151157881875796,0.1672114912268381,59,2100
+core_periphery,contagious_default_rate,controls_gini,quadratic,percentage points,2,1.2021362124313575,0.28574655961290885,90,2100
+core_periphery,contagious_default_rate,controls_gini,quadratic,percentage points,3,1.2683050584991171,0.2311611394252424,178,2100
+core_periphery,contagious_default_rate,controls_gini,quadratic,percentage points,4,1.6877145365267059,0.20026512277699549,2,2100
+core_periphery,contagious_default_rate,controls_gini,cubic,percentage points,0,1.5589236379115223,0.16828570033128576,50,2100
+core_periphery,contagious_default_rate,controls_gini,cubic,percentage points,1,1.5150997088746863,0.16722938961252254,58,2100
+core_periphery,contagious_default_rate,controls_gini,cubic,percentage points,2,1.2024704385690574,0.28473052833444645,89,2100
+core_periphery,contagious_default_rate,controls_gini,cubic,percentage points,3,1.270411444828893,0.22581267803144123,177,2100
+core_periphery,contagious_default_rate,controls_gini,cubic,percentage points,4,1.6880986964396563,0.20021283726630978,2,2100
+core_periphery,contagious_default_rate,controls_gini,spline,percentage points,0,1.5588024524085178,0.16818329455617786,52,2100
+core_periphery,contagious_default_rate,controls_gini,spline,percentage points,1,1.5148844911775252,0.16707494208739415,56,2100
+core_periphery,contagious_default_rate,controls_gini,spline,percentage points,2,1.2029442985860073,0.2834649690955956,87,2100
+core_periphery,contagious_default_rate,controls_gini,spline,percentage points,3,1.2733457971843358,0.21717355715311315,179,2100
+core_periphery,contagious_default_rate,controls_gini,spline,percentage points,4,1.691619415305845,0.19952540576305267,2,2100
+core_periphery,contagious_default_rate,controls_gini,nested,percentage points,0,1.5629672602459517,0.16526610905304007,45,2100
+core_periphery,contagious_default_rate,controls_gini,nested,percentage points,1,1.5181408615752143,0.1674662002094549,60,2100
+core_periphery,contagious_default_rate,controls_gini,nested,percentage points,2,1.2110781042088958,0.281094974533164,92,2100
+core_periphery,contagious_default_rate,controls_gini,nested,percentage points,3,1.2620573646190745,0.2367012129327436,151,2100
+core_periphery,contagious_default_rate,controls_gini,nested,percentage points,4,1.6888826139486748,0.19933629961633836,0,2100
+core_periphery,unpaid_deposits_bn,controls,controls,USD millions,0,3.7491164032649147,-0.15104372103691133,105,2100
+core_periphery,unpaid_deposits_bn,controls,controls,USD millions,1,2.804216175323323,-0.02440859960771058,105,2100
+core_periphery,unpaid_deposits_bn,controls,controls,USD millions,2,3.1097707248391733,0.19434483607787867,0,2100
+core_periphery,unpaid_deposits_bn,controls,controls,USD millions,3,2.940162697187376,0.07843944443355866,210,2100
+core_periphery,unpaid_deposits_bn,controls,controls,USD millions,4,3.830172060296164,0.1061916405918254,0,2100
+core_periphery,unpaid_deposits_bn,hhi,linear,USD millions,0,3.179937752148212,0.03223043573312345,0,2100
+core_periphery,unpaid_deposits_bn,hhi,linear,USD millions,1,2.9878809888911038,0.0344033375034849,0,2100
+core_periphery,unpaid_deposits_bn,hhi,linear,USD millions,2,3.4220208094771527,-0.02462067269653212,0,2100
+core_periphery,unpaid_deposits_bn,hhi,linear,USD millions,3,3.3737874467770315,0.00802371712698402,0,2100
+core_periphery,unpaid_deposits_bn,hhi,linear,USD millions,4,4.004212394052801,0.009647885166499393,0,2100
+core_periphery,unpaid_deposits_bn,hhi,quadratic,USD millions,0,3.1769117098357738,0.03862748968874252,0,2100
+core_periphery,unpaid_deposits_bn,hhi,quadratic,USD millions,1,2.9635501218249423,0.0481073111991599,0,2100
+core_periphery,unpaid_deposits_bn,hhi,quadratic,USD millions,2,3.3980430549499805,-0.01641138230935435,0,2100
+core_periphery,unpaid_deposits_bn,hhi,quadratic,USD millions,3,3.34967233061978,0.0011042648051345916,0,2100
+core_periphery,unpaid_deposits_bn,hhi,quadratic,USD millions,4,3.988171986820884,0.011711707381560355,0,2100
+core_periphery,unpaid_deposits_bn,hhi,cubic,USD millions,0,3.1779858736682614,0.03795886896104872,0,2100
+core_periphery,unpaid_deposits_bn,hhi,cubic,USD millions,1,2.9634841584660245,0.048173244352374245,0,2100
+core_periphery,unpaid_deposits_bn,hhi,cubic,USD millions,2,3.399983722566738,-0.018569387559332684,0,2100
+core_periphery,unpaid_deposits_bn,hhi,cubic,USD millions,3,3.351997316800858,-0.0005516100228173393,0,2100
+core_periphery,unpaid_deposits_bn,hhi,cubic,USD millions,4,3.9904801470601168,0.010641404361886542,0,2100
+core_periphery,unpaid_deposits_bn,hhi,spline,USD millions,0,3.1846001014787175,0.03618314494566155,0,2100
+core_periphery,unpaid_deposits_bn,hhi,spline,USD millions,1,2.965567882038608,0.04271119138056112,0,2100
+core_periphery,unpaid_deposits_bn,hhi,spline,USD millions,2,3.3998326533389096,-0.018089594224932393,0,2100
+core_periphery,unpaid_deposits_bn,hhi,spline,USD millions,3,3.3605814367326903,-0.009992214773189234,0,2100
+core_periphery,unpaid_deposits_bn,hhi,spline,USD millions,4,3.9883221547656116,0.009766078775350406,0,2100
+core_periphery,unpaid_deposits_bn,hhi,nested,USD millions,0,3.179937752148212,0.03223043573312345,0,2100
+core_periphery,unpaid_deposits_bn,hhi,nested,USD millions,1,2.9878809888911038,0.0344033375034849,0,2100
+core_periphery,unpaid_deposits_bn,hhi,nested,USD millions,2,3.4220208094771527,-0.02462067269653212,0,2100
+core_periphery,unpaid_deposits_bn,hhi,nested,USD millions,3,3.3737874467770315,0.00802371712698402,0,2100
+core_periphery,unpaid_deposits_bn,hhi,nested,USD millions,4,4.004212394052801,0.009647885166499393,0,2100
+core_periphery,unpaid_deposits_bn,gini,linear,USD millions,0,3.1694298132780654,0.04164314920412204,0,2100
+core_periphery,unpaid_deposits_bn,gini,linear,USD millions,1,2.963770483320025,0.04706959868262839,0,2100
+core_periphery,unpaid_deposits_bn,gini,linear,USD millions,2,3.4043904795258797,-0.019523653502454774,0,2100
+core_periphery,unpaid_deposits_bn,gini,linear,USD millions,3,3.3398247370241525,0.012925720340932867,0,2100
+core_periphery,unpaid_deposits_bn,gini,linear,USD millions,4,3.9915245877516794,0.010736318816354506,0,2100
+core_periphery,unpaid_deposits_bn,gini,quadratic,USD millions,0,3.1727898826188228,0.04079066546086907,0,2100
+core_periphery,unpaid_deposits_bn,gini,quadratic,USD millions,1,2.9636417370541195,0.047535868373697276,0,2100
+core_periphery,unpaid_deposits_bn,gini,quadratic,USD millions,2,3.404619671038875,-0.019825692556610708,0,2100
+core_periphery,unpaid_deposits_bn,gini,quadratic,USD millions,3,3.3393333839672503,0.01326569446796766,0,2100
+core_periphery,unpaid_deposits_bn,gini,quadratic,USD millions,4,3.9936397851946666,0.0083835423382016,0,2100
+core_periphery,unpaid_deposits_bn,gini,cubic,USD millions,0,3.1709849731406914,0.041432859958656754,0,2100
+core_periphery,unpaid_deposits_bn,gini,cubic,USD millions,1,2.9626207648641234,0.048426384717087934,0,2100
+core_periphery,unpaid_deposits_bn,gini,cubic,USD millions,2,3.4033203651297383,-0.01936773181038043,0,2100
+core_periphery,unpaid_deposits_bn,gini,cubic,USD millions,3,3.3525034221433714,0.0019156575462352388,0,2100
+core_periphery,unpaid_deposits_bn,gini,cubic,USD millions,4,3.9919425198581564,0.009078467064306928,0,2100
+core_periphery,unpaid_deposits_bn,gini,spline,USD millions,0,3.1750166911616304,0.039461918360827464,0,2100
+core_periphery,unpaid_deposits_bn,gini,spline,USD millions,1,2.9632558790444206,0.04701987365302862,0,2100
+core_periphery,unpaid_deposits_bn,gini,spline,USD millions,2,3.4027384098992663,-0.020217956380941926,0,2100
+core_periphery,unpaid_deposits_bn,gini,spline,USD millions,3,3.3657255386304255,-0.01033549144349366,0,2100
+core_periphery,unpaid_deposits_bn,gini,spline,USD millions,4,3.9904546485688317,0.009408271477551633,0,2100
+core_periphery,unpaid_deposits_bn,gini,nested,USD millions,0,3.1694298132780654,0.04164314920412204,0,2100
+core_periphery,unpaid_deposits_bn,gini,nested,USD millions,1,2.963770483320025,0.04706959868262839,0,2100
+core_periphery,unpaid_deposits_bn,gini,nested,USD millions,2,3.4043904795258797,-0.019523653502454774,0,2100
+core_periphery,unpaid_deposits_bn,gini,nested,USD millions,3,3.3398247370241525,0.012925720340932867,0,2100
+core_periphery,unpaid_deposits_bn,gini,nested,USD millions,4,3.9915245877516794,0.010736318816354506,0,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,linear,USD millions,0,3.689465233944065,-0.11596104543638375,125,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,linear,USD millions,1,2.7194200023235795,0.011129432273331519,92,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,linear,USD millions,2,3.0894996186702377,0.17321039664884974,49,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,linear,USD millions,3,2.897440728600341,0.09182127215749325,351,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,linear,USD millions,4,3.7840555775443594,0.11886244935052348,5,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,0,3.684145313700543,-0.10937021501446065,127,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,1,2.701988051698284,0.02349278792037235,121,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,2,3.071950434690762,0.18076940578197975,64,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,3,2.896542487665372,0.09216317938441587,326,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,quadratic,USD millions,4,3.7688417849145885,0.12118727526663897,0,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,cubic,USD millions,0,3.6844632588824138,-0.10981187791015223,132,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,cubic,USD millions,1,2.701779600537005,0.02362234102425309,121,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,cubic,USD millions,2,3.0709689459865293,0.17888072279476752,70,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,cubic,USD millions,3,2.896937337796177,0.09187173733539655,327,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,cubic,USD millions,4,3.7710450422304747,0.12006730730617632,0,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,spline,USD millions,0,3.6907358352472963,-0.11198860122527043,123,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,spline,USD millions,1,2.700894598980532,0.021201204021883968,125,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,spline,USD millions,2,3.069645465440204,0.1791739780635505,64,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,spline,USD millions,3,2.9207510572373536,0.08147208420070717,317,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,spline,USD millions,4,3.769032440471458,0.11978411239382536,0,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,nested,USD millions,0,3.689465233944065,-0.11596104543638375,125,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,nested,USD millions,1,2.7194200023235795,0.011129432273331519,92,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,nested,USD millions,2,3.0894996186702377,0.17321039664884974,49,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,nested,USD millions,3,2.897440728600341,0.09182127215749325,351,2100
+core_periphery,unpaid_deposits_bn,controls_hhi,nested,USD millions,4,3.7840555775443594,0.11886244935052348,5,2100
+core_periphery,unpaid_deposits_bn,controls_gini,linear,USD millions,0,3.6852677065917923,-0.10844378174076863,118,2100
+core_periphery,unpaid_deposits_bn,controls_gini,linear,USD millions,1,2.7014293398846876,0.022155951489615022,114,2100
+core_periphery,unpaid_deposits_bn,controls_gini,linear,USD millions,2,3.0766488631895594,0.17709120705735204,60,2100
+core_periphery,unpaid_deposits_bn,controls_gini,linear,USD millions,3,2.880734135792667,0.09812049094782604,337,2100
+core_periphery,unpaid_deposits_bn,controls_gini,linear,USD millions,4,3.76992886110578,0.11993490036783017,0,2100
+core_periphery,unpaid_deposits_bn,controls_gini,quadratic,USD millions,0,3.688160499126566,-0.10906554347925645,105,2100
+core_periphery,unpaid_deposits_bn,controls_gini,quadratic,USD millions,1,2.7013727342306044,0.022309220310907096,115,2100
+core_periphery,unpaid_deposits_bn,controls_gini,quadratic,USD millions,2,3.0773505781324,0.1766652785952323,60,2100
+core_periphery,unpaid_deposits_bn,controls_gini,quadratic,USD millions,3,2.880740632180824,0.09811331022287928,337,2100
+core_periphery,unpaid_deposits_bn,controls_gini,quadratic,USD millions,4,3.771346227589031,0.118354501615061,0,2100
+core_periphery,unpaid_deposits_bn,controls_gini,cubic,USD millions,0,3.680044291571273,-0.10665379302351918,105,2100
+core_periphery,unpaid_deposits_bn,controls_gini,cubic,USD millions,1,2.697542283677497,0.024119894778978912,132,2100
+core_periphery,unpaid_deposits_bn,controls_gini,cubic,USD millions,2,3.07355810412991,0.17814782016489383,64,2100
+core_periphery,unpaid_deposits_bn,controls_gini,cubic,USD millions,3,2.9075930663270175,0.08862744371916687,344,2100
+core_periphery,unpaid_deposits_bn,controls_gini,cubic,USD millions,4,3.7722921651732357,0.11925077809292817,0,2100
+core_periphery,unpaid_deposits_bn,controls_gini,spline,USD millions,0,3.678074930939436,-0.1066108190821482,126,2100
+core_periphery,unpaid_deposits_bn,controls_gini,spline,USD millions,1,2.6979248015788695,0.02344095776346078,117,2100
+core_periphery,unpaid_deposits_bn,controls_gini,spline,USD millions,2,3.0693081297517444,0.1779562679959893,61,2100
+core_periphery,unpaid_deposits_bn,controls_gini,spline,USD millions,3,2.932389454605136,0.07659056144490028,344,2100
+core_periphery,unpaid_deposits_bn,controls_gini,spline,USD millions,4,3.7723659265560427,0.12038941925018498,0,2100
+core_periphery,unpaid_deposits_bn,controls_gini,nested,USD millions,0,3.6852677065917923,-0.10844378174076863,118,2100
+core_periphery,unpaid_deposits_bn,controls_gini,nested,USD millions,1,2.7014293398846876,0.022155951489615022,114,2100
+core_periphery,unpaid_deposits_bn,controls_gini,nested,USD millions,2,3.0766488631895594,0.17709120705735204,60,2100
+core_periphery,unpaid_deposits_bn,controls_gini,nested,USD millions,3,2.880734135792667,0.09812049094782604,337,2100
+core_periphery,unpaid_deposits_bn,controls_gini,nested,USD millions,4,3.76992886110578,0.11993490036783017,0,2100
+core_periphery,normalised_unpaid_deposits,controls,controls,parts per million,0,5.480304955158349,-0.21011761295886577,105,2100
+core_periphery,normalised_unpaid_deposits,controls,controls,parts per million,1,3.8286600878993955,-0.022291982582392622,105,2100
+core_periphery,normalised_unpaid_deposits,controls,controls,parts per million,2,4.600324451248628,0.2018033924319137,0,2100
+core_periphery,normalised_unpaid_deposits,controls,controls,parts per million,3,4.369577990582394,0.08789297357196801,420,2100
+core_periphery,normalised_unpaid_deposits,controls,controls,parts per million,4,5.711282071421952,0.11365157582667951,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,linear,parts per million,0,4.518548291967278,0.034735210086207724,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,linear,parts per million,1,4.162356273303703,0.0333611402662205,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,linear,parts per million,2,5.142808969639422,-0.022284309658451074,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,linear,parts per million,3,5.057255498144546,0.009829893745329055,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,linear,parts per million,4,6.05094486350637,0.007415744445077088,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,quadratic,parts per million,0,4.508513803544641,0.04070491378198593,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,quadratic,parts per million,1,4.124545988590965,0.04790690960149513,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,quadratic,parts per million,2,5.114640902908841,-0.014933568449873924,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,quadratic,parts per million,3,5.0241602691316745,0.003223059135827544,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,quadratic,parts per million,4,6.030405354760517,0.009117884717518399,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,cubic,parts per million,0,4.509971657608208,0.039889537272058795,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,cubic,parts per million,1,4.124484489041778,0.04793275144147158,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,cubic,parts per million,2,5.119116574740213,-0.017058275048039473,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,cubic,parts per million,3,5.028251315835885,0.0012868515778565737,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,cubic,parts per million,4,6.033476386611946,0.008317083318149954,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,spline,parts per million,0,4.523786920507881,0.038153550294847904,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,spline,parts per million,1,4.125766902501434,0.04118020142218359,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,spline,parts per million,2,5.11882214060918,-0.016411299582888006,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,spline,parts per million,3,5.045784810877412,-0.008377845740340284,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,spline,parts per million,4,6.031914402544977,0.00726812020147849,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,nested,parts per million,0,4.518548291967278,0.034735210086207724,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,nested,parts per million,1,4.162356273303703,0.0333611402662205,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,nested,parts per million,2,5.142808969639422,-0.022284309658451074,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,nested,parts per million,3,5.057255498144546,0.009829893745329055,0,2100
+core_periphery,normalised_unpaid_deposits,hhi,nested,parts per million,4,6.05094486350637,0.007415744445077088,0,2100
+core_periphery,normalised_unpaid_deposits,gini,linear,parts per million,0,4.501700199120461,0.04413339043967168,0,2100
+core_periphery,normalised_unpaid_deposits,gini,linear,parts per million,1,4.120897103946149,0.04713686396341099,0,2100
+core_periphery,normalised_unpaid_deposits,gini,linear,parts per million,2,5.125787725824396,-0.017399702384560678,0,2100
+core_periphery,normalised_unpaid_deposits,gini,linear,parts per million,3,5.009785541913849,0.014392888920373603,0,2100
+core_periphery,normalised_unpaid_deposits,gini,linear,parts per million,4,6.037202377019383,0.008836332880311937,0,2100
+core_periphery,normalised_unpaid_deposits,gini,quadratic,parts per million,0,4.507106037315002,0.043433953232098976,0,2100
+core_periphery,normalised_unpaid_deposits,gini,quadratic,parts per million,1,4.119435231673843,0.04772007878609541,0,2100
+core_periphery,normalised_unpaid_deposits,gini,quadratic,parts per million,2,5.1258430809447395,-0.01770034569375145,0,2100
+core_periphery,normalised_unpaid_deposits,gini,quadratic,parts per million,3,5.0087416703575895,0.01476659080156617,0,2100
+core_periphery,normalised_unpaid_deposits,gini,quadratic,parts per million,4,6.039261592784727,0.0063211242864043005,0,2100
+core_periphery,normalised_unpaid_deposits,gini,cubic,parts per million,0,4.50234569683934,0.043622936764010634,0,2100
+core_periphery,normalised_unpaid_deposits,gini,cubic,parts per million,1,4.12055251041016,0.04849613951028198,0,2100
+core_periphery,normalised_unpaid_deposits,gini,cubic,parts per million,2,5.125913806366562,-0.017715032331554692,0,2100
+core_periphery,normalised_unpaid_deposits,gini,cubic,parts per million,3,5.028625838879221,0.004560727447013524,0,2100
+core_periphery,normalised_unpaid_deposits,gini,cubic,parts per million,4,6.03737713502902,0.0068501432779198845,0,2100
+core_periphery,normalised_unpaid_deposits,gini,spline,parts per million,0,4.509426246016346,0.041048960723044314,0,2100
+core_periphery,normalised_unpaid_deposits,gini,spline,parts per million,1,4.120775737401366,0.04652066076381578,0,2100
+core_periphery,normalised_unpaid_deposits,gini,spline,parts per million,2,5.125840859915729,-0.018781069226937674,0,2100
+core_periphery,normalised_unpaid_deposits,gini,spline,parts per million,3,5.049662232097041,-0.00776762046657109,0,2100
+core_periphery,normalised_unpaid_deposits,gini,spline,parts per million,4,6.037011675483893,0.006575285894644511,0,2100
+core_periphery,normalised_unpaid_deposits,gini,nested,parts per million,0,4.501700199120461,0.04413339043967168,0,2100
+core_periphery,normalised_unpaid_deposits,gini,nested,parts per million,1,4.120897103946149,0.04713686396341099,0,2100
+core_periphery,normalised_unpaid_deposits,gini,nested,parts per million,2,5.125787725824396,-0.017399702384560678,0,2100
+core_periphery,normalised_unpaid_deposits,gini,nested,parts per million,3,5.009785541913849,0.014392888920373603,0,2100
+core_periphery,normalised_unpaid_deposits,gini,nested,parts per million,4,6.037202377019383,0.008836332880311937,0,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,linear,parts per million,0,5.3997854975448405,-0.17506132668708108,139,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,linear,parts per million,1,3.730907298734699,0.015318914643872694,115,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,linear,parts per million,2,4.571110687241705,0.18161116015666345,84,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,linear,parts per million,3,4.3080905230688575,0.10140122046716316,393,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,linear,parts per million,4,5.651527200184755,0.1262134675863631,11,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,0,5.393669108759089,-0.1684439390952579,161,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,1,3.706955193833093,0.028303098296793117,129,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,2,4.551034242903411,0.1885076952293364,99,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,3,4.3074772098418,0.10215910378533388,419,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,quadratic,parts per million,4,5.635912589445237,0.12809728314355884,14,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,0,5.394265878392251,-0.16895888872714337,161,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,1,3.7066574384129627,0.028408073990446647,129,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,2,4.551960655193688,0.18661921191620878,94,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,3,4.308376114982202,0.10177031761989519,418,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,cubic,parts per million,4,5.6389418938464235,0.12726157445410602,10,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,spline,parts per million,0,5.400651219763329,-0.1708734989323193,156,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,spline,parts per million,1,3.7032694797847707,0.026002440390804793,133,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,spline,parts per million,2,4.549413889175803,0.18702480212353412,91,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,spline,parts per million,3,4.3522463896503885,0.09090452370029323,432,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,spline,parts per million,4,5.633521886549083,0.12686251903633305,0,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,nested,parts per million,0,5.3997854975448405,-0.17506132668708108,139,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,nested,parts per million,1,3.730907298734699,0.015318914643872694,115,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,nested,parts per million,2,4.571110687241705,0.18161116015666345,84,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,nested,parts per million,3,4.3080905230688575,0.10140122046716316,393,2100
+core_periphery,normalised_unpaid_deposits,controls_hhi,nested,parts per million,4,5.651527200184755,0.1262134675863631,11,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,linear,parts per million,0,5.393474585985508,-0.1677528345346182,150,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,linear,parts per million,1,3.7012329598124767,0.02717125842225765,125,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,linear,parts per million,2,4.56001854965511,0.18547703921175596,105,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,linear,parts per million,3,4.286708912638386,0.10725544335478343,437,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,linear,parts per million,4,5.634535566029793,0.12747735870332022,4,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,0,5.39666347462697,-0.16826941476748947,143,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,1,3.700269281341633,0.0273827462665428,129,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,2,4.560060813314352,0.18504503233300207,102,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,3,4.2867097176777325,0.10725503291068905,437,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,quadratic,parts per million,4,5.638660979235968,0.12575578245790253,0,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,cubic,parts per million,0,5.386524726762035,-0.16600815462855567,147,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,cubic,parts per million,1,3.7005001541308444,0.02926074351816499,125,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,cubic,parts per million,2,4.556444106053519,0.18606076419865503,106,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,cubic,parts per million,3,4.325602025029458,0.09923377911216769,434,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,cubic,parts per million,4,5.639443624022377,0.12649429879204122,0,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,spline,parts per million,0,5.384470106767171,-0.16574365719812678,151,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,spline,parts per million,1,3.699167575902449,0.02829221107669977,132,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,spline,parts per million,2,4.551719883520271,0.18563030935395985,109,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,spline,parts per million,3,4.367305220031427,0.08694541792728594,434,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,spline,parts per million,4,5.638332264134992,0.12736494463111214,0,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,nested,parts per million,0,5.393474585985508,-0.1677528345346182,150,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,nested,parts per million,1,3.7012329598124767,0.02717125842225765,125,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,nested,parts per million,2,4.56001854965511,0.18547703921175596,105,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,nested,parts per million,3,4.286708912638386,0.10725544335478343,437,2100
+core_periphery,normalised_unpaid_deposits,controls_gini,nested,parts per million,4,5.634535566029793,0.12747735870332022,4,2100

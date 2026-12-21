@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "shock": "original",
+  "corporate_haircut": 0.138,
+  "mortgage_haircut": 0.046,
+  "systems": 100,
+  "starts_per_system": 5,
+  "networks_per_system": 3,
+  "pairs_per_design": 500,
+  "excluded_pairs": 0,
+  "bank_observations": 300000,
+  "max_endpoint_discrepancy_usd_m": 2.842170943040401e-14,
+  "versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.16"
+  },
+  "source_hashes": {
+    "summary.csv": "0dcc817b18fde314d19a8b1e8d39620708b72a7aa1ba44653d8379455cd11e7d",
+    "endpoint_starts.csv": "acf4b27169ee4ed8f509b023c4f7c30ce7d9a2d9882b09594a943a638d342cc7"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "shock": "original",
+  "corporate_haircut": 0.138,
+  "mortgage_haircut": 0.046,
+  "distinct_systems": 100,
+  "networks": 3,
+  "paired_starts": 1500,
+  "system_network_pairs": 300,
+  "coefficients": 6,
+  "excluded_pairs": 0,
+  "rank_method": "average of tied ranks",
+  "independent_check": "exact fractions for default ranks, rank by pairwise counts and correlate centred ranks",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "inputs_sha256": {
+    "task11_3/endpoint_starts.csv": "acf4b27169ee4ed8f509b023c4f7c30ce7d9a2d9882b09594a943a638d342cc7",
+    "task11_3/endpoint_systems.csv": "f3d6ea8c2e203d75f6050a1996a758c9e142acd9b4030e2a31d422f2e9be8884",
+    "task11_3/shock_systems.csv": "ce54db0d4bc869b98d7c6df8259d589f473db6ebd004ecfaf52db39da4ac18bb",
+    "exposure/data/paired_systems.csv": "43fc9b7575979287f829e948830346800a09524861f18fb68a647ca67e9e6211",
+    "exposure/data/paired_starts.csv": "aa142eb126b7165aeec5cbbdfeeedab17bd2ac32c84303391513a07a4eb9f5f1"
+  }
+}

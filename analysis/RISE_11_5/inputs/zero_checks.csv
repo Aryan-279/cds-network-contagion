@@ -1,0 +1,4 @@
+topology,both_zero,only_low_zero,only_high_zero,neither_zero
+random,53,53,50,344
+core_periphery,89,17,211,183
+random_core,59,58,39,344

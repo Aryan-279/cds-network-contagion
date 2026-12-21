@@ -1,0 +1,2 @@
+-r ../robustness/requirements.txt
+scipy==1.17.0

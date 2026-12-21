@@ -1,0 +1,7 @@
+topology,shock,outcome,n_systems,spearman_rho,unique_exposure_changes,unique_outcome_changes,systems_in_tied_outcome_groups,zero_outcome_changes,positive_outcome_changes,negative_outcome_changes
+random,original,delta_default_pp,100,0.3598478516814776,100,78,30,15,37,48
+random,original,delta_loss_million,100,0.32473857319799404,100,95,6,6,75,19
+core_periphery,original,delta_default_pp,100,0.10098179967947267,100,82,26,11,6,83
+core_periphery,original,delta_loss_million,100,0.15786062612209276,100,92,9,9,21,70
+random_core,original,delta_default_pp,100,0.37257754352802686,100,79,33,11,34,55
+random_core,original,delta_loss_million,100,0.25730096028936206,100,94,7,7,79,14

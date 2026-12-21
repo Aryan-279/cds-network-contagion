@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "original_shock_endpoints_reconstructed": 3000,
+  "bank_records": 300000,
+  "max_abs_change_difference": {
+    "delta_exposure": 5.329070518200751e-15,
+    "delta_default_pp": 0,
+    "delta_loss_million": 2.842170943040401e-14
+  },
+  "max_abs_rho_difference": 5.551115123125783e-17,
+  "coefficients_verified": 6
+}
