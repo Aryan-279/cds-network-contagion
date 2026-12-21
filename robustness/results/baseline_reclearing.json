@@ -1,0 +1,15 @@
+{
+  "cases": 21000,
+  "default_vectors_matched": 21000,
+  "identical_losses": 20320,
+  "identical_recovery_vectors": 21000,
+  "max_loss_difference_bn": 2.7755575615628914e-17,
+  "max_normalised_difference": 2.710505431213761e-20,
+  "max_recovery_difference": 0.0,
+  "max_residual": 9.999778782798785e-13,
+  "networks_matched": 200,
+  "rate_matches": 21000,
+  "source_sha256": "9f557378cc0187348cc877e0eb39199d419305c4506155ed26f903682d8845a6",
+  "status": "passed",
+  "system_inputs_matched": 100
+}

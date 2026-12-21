@@ -1,0 +1,6 @@
+/_portable/
+/work/
+__pycache__/
+*.pyc
+*.npz
+*.zip

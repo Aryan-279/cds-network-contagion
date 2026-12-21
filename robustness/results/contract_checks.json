@@ -1,0 +1,15 @@
+{
+  "additional_outlier_checks": 20.0,
+  "bank_classifications": 7350000,
+  "bank_level_cases": 73500,
+  "distinct_contract_allocations": 31500,
+  "gini_error": 3.3306690738754696e-16,
+  "hhi_error": 4.163336342344337e-17,
+  "max_loan_relative_error": 1.2854689502018478e-15,
+  "outlier_tight_max_loss_gap_bn": 6.637065896875072e-12,
+  "recomputed_max_conservation_bn": 1.2853362818532332e-10,
+  "recomputed_max_map_residual": 9.999778782798785e-13,
+  "status": "passed",
+  "system_contrasts": 700,
+  "unpaid_deposits_bn_error": 5.551115123125783e-17
+}

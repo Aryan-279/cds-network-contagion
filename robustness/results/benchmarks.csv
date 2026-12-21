@@ -1,0 +1,12 @@
+case,status,recovery_error,high_precision
+no shock/full payment,passed,0.0,True
+seller distress and buyer loss,passed,0.0,False
+fully paying seller offsets loan loss,passed,0.0,False
+uninsured loan diagnostic outside baseline,passed,0.0,False
+small true default,passed,0.0,True
+small solvent surplus,passed,0.0,True
+exact full-payment boundary,passed,0.0,True
+zero recovery,passed,0.0,False
+mixed exact boundary flagged,passed,,True
+slow convergence cap flagged,passed,,False
+undefined denominator explicitly reported,passed,,False
