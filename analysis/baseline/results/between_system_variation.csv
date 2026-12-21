@@ -1,0 +1,7 @@
+topology,outcome,between_fraction
+random,contagious_default_rate,0.8196931668556986
+random,unpaid_deposits_bn,0.6410555381237172
+random,normalised_unpaid_deposits,0.6526746609170878
+core_periphery,contagious_default_rate,0.6162862182965617
+core_periphery,unpaid_deposits_bn,0.6983095955921396
+core_periphery,normalised_unpaid_deposits,0.7144311896658714

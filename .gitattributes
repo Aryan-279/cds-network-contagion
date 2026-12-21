@@ -1,0 +1,6 @@
+# The simulation checks exact source bytes and the original CSV line endings.
+*.py -text
+*.csv -text
+*.json -text
+*.xz binary
+*.gz binary
